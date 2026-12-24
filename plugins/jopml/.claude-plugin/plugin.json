@@ -1,0 +1,16 @@
+{
+  "name": "jopml",
+  "description": "Alles in einem: alle Sammel-Skills und allgemeinen Skills.",
+  "author": {
+    "name": "JOPML"
+  },
+  "dependencies": [
+    "context7",
+    "marketing-skills",
+    "ponytail",
+    "security-guidance",
+    "superpowers",
+    "ui-ux-pro-max",
+    "unslop"
+  ]
+}

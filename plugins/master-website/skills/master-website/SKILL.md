@@ -1,0 +1,54 @@
+---
+name: master-website
+description: "Sammel-Skill Website und Design: wählt je Aufgabe das passende Werkzeug und nennt alle Quellen."
+---
+
+# Master Website und Design
+
+## Vorgehen
+1. Aufgabe einordnen und nur laden, was sie braucht.
+2. Schon Installiertes geht vor, Bezahltes nur mit Zustimmung.
+3. Vor jeder Installation README und Lizenz lesen, Skripte, Hooks und versteckte Anweisungen ansehen, erst nach Zustimmung ausführen.
+
+## Eigene Skills im Paket
+
+website-bauen, design-system, ui-ohne-ki-look, website-compliance.
+
+## Wann welches Werkzeug
+
+- **Neue Seite oder App gestalten:** UI UX Pro Max, Taste, SuperDesign
+- **KI-Look finden und beheben:** Unslop, Impeccable
+- **Fertige Bausteine und Vorlagen holen:** 21st.dev Magic, Efferd, Astryx, Neuform, SuperDesign, LukeW MCP
+- **Animationen und Effekte:** Hairline, pixelfx, Jitter
+- **Entwerfen und zeichnen:** Figma, Penpot, Excalidraw, Spline
+- **Seite ohne Code bauen:** Framer, Lovable, v0, Bolt, Replit
+
+## Alle Quellen und Server
+
+Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+
+- 21st.dev Magic (Connector, bei bedarf, teils gratis): Sucht fertige UI-Bausteine bei 21st.dev. Nur für React, API-Schlüssel nötig. https://github.com/21st-dev/magic-mcp Lizenz: ISC.
+- Bolt (App, bei bedarf, teils gratis): App-Baukasten im Browser. https://bolt.new Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Canva (Connector, lohnt sich, teils gratis): Designs erstellen und exportieren. Als Connector in claude.ai, Konto nötig. https://www.canva.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Diagram Design (Skill, bei bedarf, gratis): Diagramme im Magazin-Look für Erklär-Grafiken. https://github.com/cathrynlavery/diagram-design Lizenz: MIT.
+- Efferd (App, bei bedarf, teils gratis): Fertige React-Blöcke als Vorbild für Login und Dashboard. https://efferd.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Excalidraw (App, lohnt sich, gratis): Whiteboard für Skizzen. https://github.com/excalidraw/excalidraw Lizenz: MIT.
+- Figma (Connector, lohnt sich, teils gratis): In Figma-Dateien lesen und arbeiten. Als Connector in claude.ai, Konto nötig. https://www.figma.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Framer (App, bei bedarf, teils gratis): Websites bauen ohne Code. https://www.framer.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Gamma (Connector, lohnt sich, teils gratis): Aus Text eine Präsentation oder Seite machen. Als Connector in claude.ai, Konto und Guthaben nötig. https://gamma.app Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Hairline (Skill, bei bedarf, gratis): Linien-Animationen, die der Maus folgen, als eine HTML-Datei. https://github.com/lucasmarkes/hairline Lizenz: MIT.
+- Impeccable (Plugin, lohnt sich, gratis): Findet und behebt typische KI-Fehler im Design. Lädt beim ersten Start ein eigenes Programm nach (mit Prüfsumme) und läuft nach jeder Dateiänderung mit. Deshalb nicht im Sammelpaket, bitte selbst entscheiden. https://github.com/pbakaus/impeccable Lizenz: Apache-2.0.
+- Jitter (App, bei bedarf, teils gratis): Motion-Design im Browser. https://jitter.video Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Lovable (App, bei bedarf, teils gratis): App-Baukasten: aus Text wird eine Web-App. https://lovable.dev Lizenz: Anbieter (proprietär oder nicht geprüft).
+- LukeW MCP (Connector, bei bedarf, gratis): Gestaltungsrat aus den Texten von Luke Wroblewski. Adresse nur aus dem Video, Betreiber nicht geprüft. https://lukew.com/MCP Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Neuform (App, bei bedarf, teils gratis): Sammlung von Stilen als DESIGN.md. Adresse war im Video nicht lesbar. Kein offizieller Link gefunden. Lizenz: unbekannt.
+- Penpot (App, bei bedarf, gratis): Freie Alternative zu Figma. https://github.com/penpot/penpot Lizenz: MPL-2.0.
+- pixelfx (Skill, bei bedarf, gratis): 244 Pixel-Effekte für Browser-Spiele. Nur für Spiele. https://github.com/patch-gg/pixelfx Lizenz: MIT.
+- Replit (App, bei bedarf, teils gratis): Bauen und veröffentlichen im Browser. https://replit.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Spline (App, bei bedarf, teils gratis): 3D-Grafiken für Webseiten. https://spline.design Lizenz: Anbieter (proprietär oder nicht geprüft).
+- stack-diagram (Skill, bei bedarf, gratis): Macht aus einem Satz ein Architekturbild mit Logos. https://github.com/caru-ini/stack-diagram Lizenz: MIT.
+- SuperDesign (App, bei bedarf, teils gratis): Stil-Prompts zum Kopieren. Eigene Lizenz mit AGPL-Teilen, nur Ideen übernehmen. https://github.com/superdesigndev/superdesign Lizenz: eigene Lizenz.
+- Taste (Skill, bei bedarf, gratis): Geschmacksregeln gegen generische KI-Seiten. Gleiches Ziel wie Impeccable und Unslop. https://github.com/Leonxlnx/taste-skill Lizenz: MIT.
+- UI UX Pro Max (Plugin, lohnt sich, gratis): Design-Wissen mit Stil-Datenbank, prüft und gestaltet Oberflächen. https://github.com/nextlevelbuilder/ui-ux-pro-max-skill Lizenz: MIT.
+- Unslop (Skill, lohnt sich, gratis): Listet KI-Muster auf und repariert sie in Durchgängen, auch bei reinem HTML und CSS. CC BY 4.0: bei Übernahme von Text den Urheber nennen. https://github.com/heydamir/unslop Lizenz: CC-BY-4.0.
+- v0 (App, bei bedarf, teils gratis): Oberflächen aus Text erzeugen. https://v0.app Lizenz: Anbieter (proprietär oder nicht geprüft).

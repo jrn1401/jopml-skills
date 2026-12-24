@@ -1,0 +1,11 @@
+{
+  "name": "master-website",
+  "description": "Master Website und Design: Sammel-Skill und passende Skills.",
+  "author": {
+    "name": "JOPML"
+  },
+  "dependencies": [
+    "unslop",
+    "ui-ux-pro-max"
+  ]
+}

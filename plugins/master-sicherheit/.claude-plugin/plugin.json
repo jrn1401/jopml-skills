@@ -1,0 +1,10 @@
+{
+  "name": "master-sicherheit",
+  "description": "Master Sicherheit und Recht: Sammel-Skill und passende Skills.",
+  "author": {
+    "name": "JOPML"
+  },
+  "dependencies": [
+    "security-guidance"
+  ]
+}

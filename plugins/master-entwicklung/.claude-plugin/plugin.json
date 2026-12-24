@@ -1,0 +1,12 @@
+{
+  "name": "master-entwicklung",
+  "description": "Master Programmieren: Sammel-Skill und passende Skills.",
+  "author": {
+    "name": "JOPML"
+  },
+  "dependencies": [
+    "superpowers",
+    "ponytail",
+    "context7"
+  ]
+}

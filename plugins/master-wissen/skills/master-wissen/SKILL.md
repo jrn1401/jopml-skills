@@ -1,0 +1,57 @@
+---
+name: master-wissen
+description: "Sammel-Skill Büro und Wissen: wählt je Aufgabe das passende Werkzeug und nennt alle Quellen."
+---
+
+# Master Büro und Wissen
+
+## Vorgehen
+1. Aufgabe einordnen und nur laden, was sie braucht.
+2. Schon Installiertes geht vor, Bezahltes nur mit Zustimmung.
+3. Vor jeder Installation README und Lizenz lesen, Skripte, Hooks und versteckte Anweisungen ansehen, erst nach Zustimmung ausführen.
+
+## Eigene Skills im Paket
+
+funde-auswerten.
+
+## Wann welches Werkzeug
+
+- **Unterlagen lernen:** NotebookLM
+- **PDF und Dokumente:** Stirling PDF, Anthropic Skills, Docmost
+- **Notizen und zweites Gedächtnis:** Obsidian, Readwise, Notion
+- **Aufgaben und Termine:** Vikunja, Linear, Cal.diy (Cal.com), Motion
+- **Recherche:** Agent Reach, Last 30 Days, Firecrawl, YouTube Transcripts
+- **Diktieren und Meetings:** Wispr Flow, Granola
+
+## Alle Quellen und Server
+
+Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+
+- Actual Budget (App, bei bedarf, gratis): Haushaltsbuch statt YNAB. https://github.com/actualbudget/actual Lizenz: MIT.
+- Anthropic Skills (Plugin, lohnt sich, gratis): Word, Excel, PowerPoint, PDF. In claude.ai eingebaut. Lizenz je Ordner. https://github.com/anthropics/skills Lizenz: keine Lizenz erkannt.
+- Baserow (App, bei bedarf, gratis): Datenbank wie Airtable. Eigene Lizenz. https://github.com/baserow/baserow Lizenz: eigene Lizenz.
+- Cal.diy (Cal.com) (App, bei bedarf, gratis): Termine buchen lassen. https://github.com/calcom/cal.diy Lizenz: MIT.
+- CleanShot X (App, bei bedarf, bezahlt): Screenshots am Mac. https://cleanshot.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Docmost (App, bei bedarf, gratis): Wiki mit Live-Zusammenarbeit. https://github.com/docmost/docmost Lizenz: AGPL-3.0.
+- Google Forms (App, bei bedarf, gratis): Formulare. https://forms.google.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Google Workspace (Connector, lohnt sich, teils gratis): Gmail, Kalender, Docs und Drive. Connectoren in claude.ai. https://workspace.google.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Granola (App, bei bedarf, teils gratis): Meeting-Notizen. Vorher alle fragen. https://www.granola.ai Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Gumloop (App, bei bedarf, teils gratis): KI-Abläufe zum Klicken. https://www.gumloop.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- iCloud+ (App, bei bedarf, bezahlt): Apple-Speicher für Fotos und Dateien. https://www.apple.com/icloud/ Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Knowledge Work Plugins (Plugin, bei bedarf, gratis): Anthropic-Plugins für Büro, Recht, Finanzen, Vertrieb. Nur die Bereiche, die gebraucht werden. https://github.com/anthropics/knowledge-work-plugins Lizenz: Apache-2.0.
+- Kostenlose KI-Kurse (App, bei bedarf, gratis): Lernkurse zu KI. https://anthropic.skilljar.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- LibreTranslate (App, bei bedarf, gratis): Eigener Übersetzer. Schwächer als DeepL. https://github.com/LibreTranslate/LibreTranslate Lizenz: AGPL-3.0.
+- Lindy (App, bei bedarf, teils gratis): KI-Assistenten für Büroaufgaben. https://www.lindy.ai Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Make (App, bei bedarf, teils gratis): Automatisierungen zum Klicken. https://www.make.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Motion (App, bei bedarf, bezahlt): KI-Kalender. https://www.usemotion.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- n8n (App, lohnt sich, gratis): Automatisierungen selbst hosten. Eigene Lizenz. https://github.com/n8n-io/n8n Lizenz: eigene Lizenz.
+- NotebookLM (App, lohnt sich, gratis): Aus Unterlagen Zusammenfassungen und Podcasts machen. https://notebooklm.google Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Obsidian (App, bei bedarf, gratis):  https://obsidian.md Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Raycast (App, bei bedarf, teils gratis): Schnellstarter. https://www.raycast.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Readwise (App, bei bedarf, bezahlt): Markierungen wiederholen. https://readwise.io Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Relay.app (App, bei bedarf, teils gratis): Automatisierung mit Freigabe durch Menschen. https://www.relay.app Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Rusty Files (App, bei bedarf, gratis): Schneller Dateimanager für Windows und Mac. https://github.com/gelenmedya/rustyfiles Lizenz: MIT.
+- Stirling PDF (App, lohnt sich, gratis): PDF zusammenfügen, komprimieren, unterschreiben, lokal. Eigene Lizenz. https://github.com/Stirling-Tools/Stirling-PDF Lizenz: eigene Lizenz.
+- Vikunja (App, bei bedarf, gratis): Aufgabenlisten statt Todoist. https://github.com/go-vikunja/vikunja Lizenz: AGPL-3.0.
+- Wispr Flow (App, bei bedarf, teils gratis): Diktieren in jede App. https://wisprflow.ai Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Zapier (Connector, bei bedarf, teils gratis): Viele Apps verbinden. Nur wenn ein direkter Connector fehlt. https://github.com/zapier/mcp Lizenz: MIT.

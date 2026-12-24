@@ -1,0 +1,119 @@
+{
+  "name": "jopml",
+  "owner": {
+    "name": "JOPML"
+  },
+  "description": "Sammel-Skills und Plugin-Pakete nach Themen.",
+  "plugins": [
+    {
+      "name": "jopml",
+      "source": "./plugins/jopml",
+      "description": "Alles in einem: alle Sammel-Skills und allgemeinen Skills."
+    },
+    {
+      "name": "master-website",
+      "source": "./plugins/master-website",
+      "description": "Master Website und Design: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "master-entwicklung",
+      "source": "./plugins/master-entwicklung",
+      "description": "Master Programmieren: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "master-sicherheit",
+      "source": "./plugins/master-sicherheit",
+      "description": "Master Sicherheit und Recht: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "master-ki",
+      "source": "./plugins/master-ki",
+      "description": "Master KI und Verbrauch: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "master-homelab",
+      "source": "./plugins/master-homelab",
+      "description": "Master Homelab: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "master-video",
+      "source": "./plugins/master-video",
+      "description": "Master Video, Bild und Ton: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "master-marketing",
+      "source": "./plugins/master-marketing",
+      "description": "Master Marketing und Verkaufen: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "master-wissen",
+      "source": "./plugins/master-wissen",
+      "description": "Master Büro und Wissen: Sammel-Skill und passende Skills."
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heydamir/unslop.git",
+        "sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
+      },
+      "description": "Original von heydamir/unslop (geprüfter Stand)."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+        "sha": "96cb393334889490f551333ebbc0257852df712e"
+      },
+      "description": "Original von nextlevelbuilder/ui-ux-pro-max-skill (geprüfter Stand)."
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/obra/superpowers.git",
+        "sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+      },
+      "description": "Original von obra/superpowers (geprüfter Stand)."
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DietrichGebert/ponytail.git",
+        "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+      },
+      "description": "Original von DietrichGebert/ponytail (geprüfter Stand)."
+    },
+    {
+      "name": "marketing-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/coreyhaines31/marketingskills.git",
+        "sha": "52e78c716af775e50b80f72025413872aa0b09b5"
+      },
+      "description": "Original von coreyhaines31/marketingskills (geprüfter Stand)."
+    },
+    {
+      "name": "context7",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "sha": "c9308d8f85c0dd11919e9c9620743e5246980241",
+        "path": "external_plugins/context7"
+      },
+      "description": "Original von anthropics/claude-plugins-official (geprüfter Stand)."
+    },
+    {
+      "name": "security-guidance",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "sha": "c9308d8f85c0dd11919e9c9620743e5246980241",
+        "path": "plugins/security-guidance"
+      },
+      "description": "Original von anthropics/claude-plugins-official (geprüfter Stand)."
+    }
+  ]
+}

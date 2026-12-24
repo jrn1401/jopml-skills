@@ -1,0 +1,10 @@
+{
+  "name": "master-marketing",
+  "description": "Master Marketing und Verkaufen: Sammel-Skill und passende Skills.",
+  "author": {
+    "name": "JOPML"
+  },
+  "dependencies": [
+    "marketing-skills"
+  ]
+}
