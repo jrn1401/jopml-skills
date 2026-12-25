@@ -16,6 +16,7 @@ funde-auswerten.
 
 ## Wann welches Werkzeug
 
+- **Passenden Skill finden:** Find Skills
 - **Unterlagen lernen:** NotebookLM
 - **PDF und Dokumente:** Stirling PDF, Anthropic Skills, Docmost
 - **Notizen und zweites Gedächtnis:** Obsidian, Readwise, Notion
@@ -35,6 +36,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - CleanShot X (App, bei bedarf, bezahlt): Screenshots am Mac. https://cleanshot.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Composio (Connector, bei bedarf, teils gratis): Viele Konten einmal verbinden und jeder KI über eine MCP-Adresse geben. Speichert die Zugänge zu deinen Konten in der eigenen Cloud (Stand 25.12.). https://composio.dev Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Docmost (App, bei bedarf, gratis): Wiki mit Live-Zusammenarbeit. https://github.com/docmost/docmost Lizenz: AGPL-3.0.
+- Find Skills (Skill, lohnt sich, gratis): Sucht zu einer Aufgabe den passenden Skill, prüft Verbreitung und Herkunft und fragt vor dem Installieren. Verzeichnis dazu: skills.sh. Gezeigt im Short „Finding a Claude Skill Without Knowing Its Name“ von Kayvon Jafarzadeh: https://www.youtube.com/shorts/3LEYflkbqSQ https://github.com/vercel-labs/skills/tree/main/skills/find-skills Lizenz: MIT.
 - Google Forms (App, bei bedarf, gratis): Formulare. https://forms.google.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Google Workspace (Connector, lohnt sich, teils gratis): Gmail, Kalender, Docs und Drive. Connectoren in claude.ai. https://workspace.google.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Granola (App, bei bedarf, teils gratis): Meeting-Notizen. Vorher alle fragen. https://www.granola.ai Lizenz: Anbieter (proprietär oder nicht geprüft).
@@ -49,10 +51,12 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - n8n (App, lohnt sich, gratis): Automatisierungen selbst hosten. Eigene Lizenz. https://github.com/n8n-io/n8n Lizenz: eigene Lizenz.
 - NotebookLM (App, lohnt sich, gratis): Aus Unterlagen Zusammenfassungen und Podcasts machen. https://notebooklm.google Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Obsidian (App, bei bedarf, gratis):  https://obsidian.md Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Obsidian Skills (Skill, bei bedarf, gratis): Notizen, Basen und Canvas in Obsidian bearbeiten. https://github.com/obsidianmd/obsidian-skills Lizenz: MIT.
 - Raycast (App, bei bedarf, teils gratis): Schnellstarter. https://www.raycast.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Readwise (App, bei bedarf, bezahlt): Markierungen wiederholen. https://readwise.io Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Relay.app (App, bei bedarf, teils gratis): Automatisierung mit Freigabe durch Menschen. https://www.relay.app Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Rusty Files (App, bei bedarf, gratis): Schneller Dateimanager für Windows und Mac. https://github.com/gelenmedya/rustyfiles Lizenz: MIT.
+- Scientific Agent Skills (Skill, bei bedarf, gratis): Große Sammlung für Recherche und Naturwissenschaften. Nur einzelne Skills nehmen; die Anleitung installiert Zusatzprogramme. https://github.com/K-Dense-AI/scientific-agent-skills Lizenz: MIT.
 - Stirling PDF (App, lohnt sich, gratis): PDF zusammenfügen, komprimieren, unterschreiben, lokal. Eigene Lizenz. https://github.com/Stirling-Tools/Stirling-PDF Lizenz: eigene Lizenz.
 - Vikunja (App, bei bedarf, gratis): Aufgabenlisten statt Todoist. https://github.com/go-vikunja/vikunja Lizenz: AGPL-3.0.
 - Wispr Flow (App, bei bedarf, teils gratis): Diktieren in jede App. https://wisprflow.ai Lizenz: Anbieter (proprietär oder nicht geprüft).

@@ -16,7 +16,8 @@ modell-koordinator, aufraeumen-sparen.
 
 ## Wann welches Werkzeug
 
-- **Verbrauch messen und senken:** CodeBurn, Ponytail
+- **Skill suchen oder selbst bauen:** Find Skills, Skill Creator (Anthropic), Skill Seekers
+- **Verbrauch messen und senken:** CodeBurn, Ponytail, Caveman
 - **Lokale Modelle:** Ollama, LM Studio, Open WebUI
 - **Automatisieren:** n8n, Zapier, Make, Relay.app
 - **Gedächtnis:** Claude-Mem, Obsidian
@@ -26,6 +27,7 @@ modell-koordinator, aufraeumen-sparen.
 Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Agent Reach (Skill, bei bedarf, gratis): Liest X, Reddit, YouTube und GitHub. Nutzungsbedingungen der Plattformen und Zugangsdaten prüfen. https://github.com/Panniantong/Agent-Reach Lizenz: MIT.
+- Caveman (Skill, bei bedarf, gratis): Sehr knappe Antworten, spart Verbrauch. Das Paket bringt auch einen lokalen Proxy mit; der Skill allein reicht. https://github.com/JuliusBrussee/caveman Lizenz: Apache-2.0.
 - ChatGPT (App, bei bedarf, teils gratis):  https://chatgpt.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Claude-Mem (Plugin, bei bedarf, gratis): Gedächtnis über Sitzungen. https://github.com/thedotmack/claude-mem Lizenz: Apache-2.0.
 - CodeBurn (App, lohnt sich, gratis): Zeigt lokal, was wie viel Verbrauch kostet. https://github.com/getagentseal/codeburn Lizenz: MIT.
@@ -47,5 +49,8 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Ollama (App, lohnt sich, gratis): Lokale Modelle auf dem eigenen PC. https://github.com/ollama/ollama Lizenz: MIT.
 - Open WebUI (App, bei bedarf, gratis): Chat-Oberfläche für lokale Modelle. Eigene Lizenz. https://github.com/open-webui/open-webui Lizenz: eigene Lizenz.
 - OpenClaw (App, bei bedarf, gratis): Persönlicher Assistent auf dem eigenen Gerät. Hat weite Rechte, nur auf einem getrennten Rechner ausprobieren. https://github.com/openclaw/openclaw Lizenz: MIT.
+- Prompt Master (Skill, bei bedarf, gratis): Schreibt passgenaue Prompts für andere KI-Werkzeuge. https://github.com/nidhinjs/prompt-master Lizenz: MIT.
 - RAGFlow (App, bei bedarf, gratis): Fragen an eigene Dokumente. https://github.com/infiniflow/ragflow Lizenz: Apache-2.0.
 - SearXNG (App, lohnt sich, gratis): Private Suche, auch für lokale KI. https://github.com/searxng/searxng Lizenz: AGPL-3.0.
+- Skill Creator (Anthropic) (Skill, lohnt sich, gratis): Eigene Skills bauen, testen und nachschärfen. https://github.com/anthropics/skills/tree/main/skills/skill-creator Lizenz: Apache-2.0.
+- Skill Seekers (Skill, bei bedarf, gratis): Macht aus Doku-Seiten, Repos und PDFs einen Skill. https://github.com/yusufkaraaslan/Skill_Seekers Lizenz: MIT.

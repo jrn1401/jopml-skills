@@ -32,6 +32,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Marketing Skills (Plugin, lohnt sich, gratis): Werbetexte, SEO, Analyse und Wachstum. Enthält Werkzeuge für viele Dienste; Schlüssel nur setzen, wenn gebraucht. https://github.com/coreyhaines31/marketingskills Lizenz: MIT.
 - Microsoft Clarity (Connector, bei bedarf, gratis): Zeigt Klicks und Hänger. Aufzeichnung nur mit Einwilligung. https://github.com/microsoft/clarity-mcp-server Lizenz: MIT.
 - Open SEO (App, bei bedarf, teils gratis): Rankings und Keywords, selbst hostbar. Datenquelle kostet. https://github.com/every-app/open-seo Lizenz: MIT.
+- PM Skills (Skill, bei bedarf, gratis): Produktidee prüfen, Zielgruppe, Strategie. https://github.com/phuryn/pm-skills Lizenz: MIT.
 - PostHog (Connector, bei bedarf, teils gratis): Sehen, was in der App genutzt wird. Einwilligung klären. https://posthog.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Postiz (App, bei bedarf, gratis): Social-Media-Planer, selbst hostbar. https://github.com/gitroomhq/postiz-app Lizenz: AGPL-3.0.
 - Resend (Connector, bei bedarf, teils gratis): Mails aus der App versenden. Nur an Leute, die eingewilligt haben. https://github.com/resend/resend-mcp Lizenz: MIT.
