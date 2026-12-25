@@ -25,13 +25,15 @@ funde-auswerten.
 
 ## Alle Quellen und Server
 
-Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Actual Budget (App, bei bedarf, gratis): Haushaltsbuch statt YNAB. https://github.com/actualbudget/actual Lizenz: MIT.
 - Anthropic Skills (Plugin, lohnt sich, gratis): Word, Excel, PowerPoint, PDF. In claude.ai eingebaut. Lizenz je Ordner. https://github.com/anthropics/skills Lizenz: keine Lizenz erkannt.
+- Awesome Claude Skills (Skill, bei bedarf, gratis): Liste weiterer Skills zum Stöbern. Nur eine Liste, jeden Eintrag einzeln prüfen. https://github.com/ComposioHQ/awesome-claude-skills Lizenz: keine Lizenzdatei erkannt.
 - Baserow (App, bei bedarf, gratis): Datenbank wie Airtable. Eigene Lizenz. https://github.com/baserow/baserow Lizenz: eigene Lizenz.
 - Cal.diy (Cal.com) (App, bei bedarf, gratis): Termine buchen lassen. https://github.com/calcom/cal.diy Lizenz: MIT.
 - CleanShot X (App, bei bedarf, bezahlt): Screenshots am Mac. https://cleanshot.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Composio (Connector, bei bedarf, teils gratis): Viele Konten einmal verbinden und jeder KI über eine MCP-Adresse geben. Speichert die Zugänge zu deinen Konten in der eigenen Cloud (Stand 25.12.). https://composio.dev Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Docmost (App, bei bedarf, gratis): Wiki mit Live-Zusammenarbeit. https://github.com/docmost/docmost Lizenz: AGPL-3.0.
 - Google Forms (App, bei bedarf, gratis): Formulare. https://forms.google.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Google Workspace (Connector, lohnt sich, teils gratis): Gmail, Kalender, Docs und Drive. Connectoren in claude.ai. https://workspace.google.com Lizenz: Anbieter (proprietär oder nicht geprüft).

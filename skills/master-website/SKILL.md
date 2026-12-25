@@ -12,7 +12,7 @@ description: "Sammel-Skill Website und Design: wählt je Aufgabe das passende We
 
 ## Eigene Skills im Paket
 
-website-bauen, design-system, ui-ohne-ki-look, website-compliance.
+website-wirkung, website-effekte, website-bauen, design-system, ui-ohne-ki-look, website-compliance.
 
 ## Wann welches Werkzeug
 
@@ -25,7 +25,7 @@ website-bauen, design-system, ui-ohne-ki-look, website-compliance.
 
 ## Alle Quellen und Server
 
-Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - 21st.dev Magic (Connector, bei bedarf, teils gratis): Sucht fertige UI-Bausteine bei 21st.dev. Nur für React, API-Schlüssel nötig. https://github.com/21st-dev/magic-mcp Lizenz: ISC.
 - Bolt (App, bei bedarf, teils gratis): App-Baukasten im Browser. https://bolt.new Lizenz: Anbieter (proprietär oder nicht geprüft).
@@ -33,9 +33,10 @@ Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Diagram Design (Skill, bei bedarf, gratis): Diagramme im Magazin-Look für Erklär-Grafiken. https://github.com/cathrynlavery/diagram-design Lizenz: MIT.
 - Efferd (App, bei bedarf, teils gratis): Fertige React-Blöcke als Vorbild für Login und Dashboard. https://efferd.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Excalidraw (App, lohnt sich, gratis): Whiteboard für Skizzen. https://github.com/excalidraw/excalidraw Lizenz: MIT.
-- Figma (Connector, lohnt sich, teils gratis): In Figma-Dateien lesen und arbeiten. Als Connector in claude.ai, Konto nötig. https://www.figma.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Figma (Connector, lohnt sich, teils gratis): In Figma-Dateien lesen und arbeiten. Als Connector in claude.ai, Konto nötig. Kostenloser Tarif: 20 Lese-Aufrufe im Monat (Stand 24.12.). https://www.figma.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Framer (App, bei bedarf, teils gratis): Websites bauen ohne Code. https://www.framer.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Gamma (Connector, lohnt sich, teils gratis): Aus Text eine Präsentation oder Seite machen. Als Connector in claude.ai, Konto und Guthaben nötig. https://gamma.app Lizenz: Anbieter (proprietär oder nicht geprüft).
+- GSAP Skills (Skill, bei bedarf, gratis): Offizielle Anleitungen für Animationen mit der Bibliothek GSAP (Scroll, Zeitleisten). Von GreenSock. Die Bibliothek GSAP hat eigene Bedingungen, vorher lesen. https://github.com/greensock/gsap-skills Lizenz: MIT.
 - Hairline (Skill, bei bedarf, gratis): Linien-Animationen, die der Maus folgen, als eine HTML-Datei. https://github.com/lucasmarkes/hairline Lizenz: MIT.
 - Impeccable (Plugin, lohnt sich, gratis): Findet und behebt typische KI-Fehler im Design. Lädt beim ersten Start ein eigenes Programm nach (mit Prüfsumme) und läuft nach jeder Dateiänderung mit. Deshalb nicht im Sammelpaket, bitte selbst entscheiden. https://github.com/pbakaus/impeccable Lizenz: Apache-2.0.
 - Jitter (App, bei bedarf, teils gratis): Motion-Design im Browser. https://jitter.video Lizenz: Anbieter (proprietär oder nicht geprüft).
@@ -45,10 +46,13 @@ Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Penpot (App, bei bedarf, gratis): Freie Alternative zu Figma. https://github.com/penpot/penpot Lizenz: MPL-2.0.
 - pixelfx (Skill, bei bedarf, gratis): 244 Pixel-Effekte für Browser-Spiele. Nur für Spiele. https://github.com/patch-gg/pixelfx Lizenz: MIT.
 - Replit (App, bei bedarf, teils gratis): Bauen und veröffentlichen im Browser. https://replit.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Skills von Emil Kowalski (Skill, bei bedarf, gratis): Regeln für gute Oberflächen und Bewegung im Detail. https://github.com/emilkowalski/skills Lizenz: MIT.
 - Spline (App, bei bedarf, teils gratis): 3D-Grafiken für Webseiten. https://spline.design Lizenz: Anbieter (proprietär oder nicht geprüft).
 - stack-diagram (Skill, bei bedarf, gratis): Macht aus einem Satz ein Architekturbild mit Logos. https://github.com/caru-ini/stack-diagram Lizenz: MIT.
+- Stitch Skills (Skill, bei bedarf, gratis): Entwürfe mit Google Stitch in Code überführen. Braucht den Stitch-MCP-Server. https://github.com/google-labs-code/stitch-skills Lizenz: Apache-2.0.
 - SuperDesign (App, bei bedarf, teils gratis): Stil-Prompts zum Kopieren. Eigene Lizenz mit AGPL-Teilen, nur Ideen übernehmen. https://github.com/superdesigndev/superdesign Lizenz: eigene Lizenz.
 - Taste (Skill, bei bedarf, gratis): Geschmacksregeln gegen generische KI-Seiten. Gleiches Ziel wie Impeccable und Unslop. https://github.com/Leonxlnx/taste-skill Lizenz: MIT.
 - UI UX Pro Max (Plugin, lohnt sich, gratis): Design-Wissen mit Stil-Datenbank, prüft und gestaltet Oberflächen. https://github.com/nextlevelbuilder/ui-ux-pro-max-skill Lizenz: MIT.
 - Unslop (Skill, lohnt sich, gratis): Listet KI-Muster auf und repariert sie in Durchgängen, auch bei reinem HTML und CSS. CC BY 4.0: bei Übernahme von Text den Urheber nennen. https://github.com/heydamir/unslop Lizenz: CC-BY-4.0.
 - v0 (App, bei bedarf, teils gratis): Oberflächen aus Text erzeugen. https://v0.app Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Vercel Agent Skills (Skill, bei bedarf, gratis): Sammlung von Vercel, unter anderem Prüfregeln für Web-Oberflächen und React. Nur verlinkt. https://github.com/vercel-labs/agent-skills Lizenz: keine Lizenzdatei erkannt.

@@ -20,7 +20,7 @@ description: "Sammel-Skill Marketing und Verkaufen: wählt je Aufgabe das passen
 
 ## Alle Quellen und Server
 
-Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Chatwoot (App, bei bedarf, gratis): Support-Chat für die Website. Eigene Lizenz. https://github.com/chatwoot/chatwoot Lizenz: eigene Lizenz.
 - Claude SEO (Plugin, bei bedarf, gratis): SEO-Prüfung einer Website. Python-Prüfung läuft bei jedem Dateizugriff mit. https://github.com/AgriciDaniel/claude-seo Lizenz: MIT.

@@ -23,7 +23,7 @@ modell-koordinator, aufraeumen-sparen.
 
 ## Alle Quellen und Server
 
-Stand 2026-12-24. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Agent Reach (Skill, bei bedarf, gratis): Liest X, Reddit, YouTube und GitHub. Nutzungsbedingungen der Plattformen und Zugangsdaten prüfen. https://github.com/Panniantong/Agent-Reach Lizenz: MIT.
 - ChatGPT (App, bei bedarf, teils gratis):  https://chatgpt.com Lizenz: Anbieter (proprietär oder nicht geprüft).
