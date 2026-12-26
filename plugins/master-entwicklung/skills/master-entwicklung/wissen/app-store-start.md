@@ -6,6 +6,9 @@
 - Jede Version wird geprüft.
 - Als Anbieter in der EU werden Kontaktdaten angezeigt.
 
+## Google Play
+Einmalig 25 US-Dollar. Neue persönliche Konten brauchen vorher einen geschlossenen Test mit mindestens 12 Testern über 14 Tage. Der ganze Weg bis online steht in „Die erste App live bringen“.
+
 ## Screenshots
 Ein Hintergrund für alle Bilder. Erstes Bild: die App in einem Satz. Zweites: die wichtigste Funktion. Drittes: das, was man Freunden zeigt. Ein Satz je Bild.
 

@@ -56,6 +56,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Last 30 Days (Skill, bei bedarf, gratis): Was in den letzten 30 Tagen zu einem Thema los war. https://github.com/mvanhorn/last30days-skill Lizenz: MIT.
 - LM Studio (App, bei bedarf, gratis): Lokale Modelle mit Oberfläche. https://lmstudio.ai Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Manus (App, bei bedarf, teils gratis): Allzweck-Agent. https://manus.im Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Morphy (App, bei bedarf, teils gratis): Arbeitsfläche, auf der mehrere KI-Agenten nebeneinander arbeiten. Gratis bis 3 gleichzeitige Agenten. Nicht getestet. https://www.appmorphy.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - N8n Agents (n8n) (Skill, bei bedarf, gratis): KI-Agenten in n8n bauen. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-agents Lizenz: MIT.
 - N8n Code Javascript (n8n) (Skill, bei bedarf, gratis): JavaScript in n8n-Bausteinen. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-code-javascript Lizenz: MIT.
 - N8n Error Handling (n8n) (Skill, bei bedarf, gratis): Fehler in Abläufen laut und auffindbar machen. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-error-handling Lizenz: MIT.
@@ -96,4 +97,5 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/lernen-ki-videos.md`: Videos und Zertifikate zum KI-Lernen. Drei gute Lernvideos und sieben kostenlose Kurse mit Nachweis.
 - `wissen/claude-erweiterungen.md`: 80 Claude-Erweiterungen, einzeln geprüft. Design, Recherche, Text, Video, Social, Büro, SEO, Werbung, Vertrieb, Agenten: was sich lohnt, was schon da ist, was nicht.
 - `wissen/ki-zentrale.md`: KI-Zentrale: Bereiche und Helfer. Je Bereich ein Auftrag für deine KI, ein gemeinsames Gedächtnis.
+- `wissen/agenten-parallel.md`: Mehrere KI-Agenten gleichzeitig. Eine Liste sauber auf mehrere Agenten aufteilen, mit Wegen in Claude Code und passenden Apps.
 

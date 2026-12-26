@@ -33,6 +33,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Agent Browser (Skill, bei bedarf, gratis): Browser per Kommandozeile für KI-Agenten. https://github.com/vercel-labs/agent-browser Lizenz: Apache-2.0.
 - Agent Skills von Addy Osmani (Skill, lohnt sich, gratis): Planen, Aufgaben schneiden, Schnittstellen, Oberflächen und Absichern als einzelne Arbeitsregeln. https://github.com/addyosmani/agent-skills Lizenz: MIT.
 - API And Interface Design (Addy Osmani) (Skill, bei bedarf, gratis): Stabile Schnittstellen entwerfen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/api-and-interface-design Lizenz: MIT.
+- Appwrite (App, bei bedarf, teils gratis): Datenbank, Login, Speicher und Funktionen. https://appwrite.io Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Archify (Skill, bei bedarf, gratis): Aus Idee oder Code ein interaktives Diagramm oder eine Seite zur Erklärung. https://github.com/tt-a1i/archify Lizenz: Apache-2.0.
 - Awesome Claude Code (App, bei bedarf, gratis): Kuratierte Linkliste zum Stöbern. https://github.com/hesreallyhim/awesome-claude-code Lizenz: eigene Lizenz.
 - Brainstorming (Superpowers) (Skill, bei bedarf, gratis): Vor dem Bauen Ziel und Varianten klären. https://github.com/obra/superpowers/tree/HEAD/skills/brainstorming Lizenz: MIT.
@@ -63,16 +64,20 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Git Workflow And Versioning (Addy Osmani) (Skill, bei bedarf, gratis): Saubere Commits, Zweige und Versionen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/git-workflow-and-versioning Lizenz: MIT.
 - GitHub (Connector, lohnt sich, teils gratis): Code, Pull Requests und CI. Für die KI braucht es einen Zugangsschlüssel (Token), nie in einen Chat eingeben. https://github.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Grill Me (Matt Pocock) (Skill, bei bedarf, gratis): Fragt einen Plan hart aus, bis er trägt. https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grill-me Lizenz: MIT.
+- Hetzner Cloud (App, bei bedarf, kostenpflichtig): Günstige eigene Server. https://www.hetzner.com/de/cloud Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Hunt (Waza) (Skill, bei bedarf, gratis): Ursache finden, bevor etwas repariert wird. https://github.com/tw93/Waza/tree/HEAD/skills/hunt Lizenz: MIT.
 - Improve Codebase Architecture (Matt Pocock) (Skill, bei bedarf, gratis): Schwachstellen im Aufbau finden und verbessern. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/improve-codebase-architecture Lizenz: MIT.
 - Incremental Implementation (Addy Osmani) (Skill, bei bedarf, gratis): In kleinen, prüfbaren Scheiben liefern. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/incremental-implementation Lizenz: MIT.
 - Interview Me (Addy Osmani) (Skill, bei bedarf, gratis): Fragt nach, bis klar ist, was wirklich gewollt ist. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/interview-me Lizenz: MIT.
+- IONOS Deploy Now (App, bei bedarf, kostenpflichtig): Websites und Apps direkt von GitHub veröffentlichen. Lockpreis im ersten Monat. https://www.ionos.de/hosting/deploy-now Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Karpathy Guidelines (Skill, bei bedarf, gratis): Eine kurze Regeldatei gegen typische Programmierfehler von KIs. Nur verlinkt. https://github.com/multica-ai/andrej-karpathy-skills Lizenz: keine Lizenzdatei erkannt.
 - MCP Builder (Anthropic) (Skill, bei bedarf, gratis): Eigene MCP-Server sauber bauen. https://github.com/anthropics/skills/tree/main/skills/mcp-builder Lizenz: Apache-2.0.
 - Modern Python (Trail of Bits) (Skill, bei bedarf, gratis): Heutige Werkzeuge für Python-Projekte. https://github.com/trailofbits/skills/tree/HEAD/plugins/modern-python/skills/modern-python Lizenz: CC BY-SA 4.0.
 - Mutation Testing (Trail of Bits) (Skill, bei bedarf, gratis): Prüfen, ob die Tests wirklich etwas merken. https://github.com/trailofbits/skills/tree/HEAD/plugins/mutation-testing/skills/mutation-testing Lizenz: CC BY-SA 4.0.
 - Namecheap (App, bei bedarf, bezahlt): Eigene Domain kaufen. https://www.namecheap.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Neon (App, bei bedarf, teils gratis): Postgres mit Branches. https://neon.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Netlify (App, lohnt sich, teils gratis): Hosting mit Auto-Deploy für Websites. https://www.netlify.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Nhost (App, bei bedarf, teils gratis): Backend mit Datenbank und Login. https://nhost.io Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Observability And Instrumentation (Addy Osmani) (Skill, bei bedarf, gratis): Protokolle und Messwerte einbauen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/observability-and-instrumentation Lizenz: MIT.
 - Official Plugins (App, lohnt sich, gratis): Anthropics Plugin-Verzeichnis, hier zuerst suchen. https://github.com/anthropics/claude-plugins-official Lizenz: Apache-2.0.
 - OpenCode (App, bei bedarf, gratis): Offener Coding-Agent für viele Modelle. https://github.com/anomalyco/opencode Lizenz: MIT.
@@ -130,4 +135,6 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/app-baukasten-stack.md`: Welche Dienste eine App mit Abos braucht. Zahlung, Login, Datenbank, Mails, Analyse, Fehler: der Stapel für ein eigenes Produkt.
 - `wissen/projekt-dokumente.md`: Fünf Dokumente, bevor die KI losbaut. Anforderungen, Technik, Plan, Tests, Veröffentlichung.
 - `wissen/roblox-mit-ki.md`: Roblox-Spiel mit KI bauen. Ablauf von der Idee bis zum Test, Studio verbinden und fertige Aufträge zum Kopieren.
+- `wissen/app-live-gehen.md`: Die erste App live bringen. Fünf Schritte von lokal bis online, die Haken der Gratis-Tarife und was in der Praxis noch dazukommt.
+- `wissen/agenten-parallel.md`: Mehrere KI-Agenten gleichzeitig. Eine Liste sauber auf mehrere Agenten aufteilen, mit Wegen in Claude Code und passenden Apps.
 
