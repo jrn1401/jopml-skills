@@ -116,3 +116,18 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Workers Best Practices (Cloudflare) (Skill, bei bedarf, gratis): Server-Funktionen sauber betreiben. https://github.com/cloudflare/skills/tree/HEAD/skills/workers-best-practices Lizenz: Apache-2.0.
 - Wrangler (Cloudflare) (Skill, bei bedarf, gratis): Cloudflare-Kommandozeile. https://github.com/cloudflare/skills/tree/HEAD/skills/wrangler Lizenz: Apache-2.0.
 - Writing Plans (Superpowers) (Skill, bei bedarf, gratis): Ausführbaren Plan schreiben. https://github.com/obra/superpowers/tree/HEAD/skills/writing-plans Lizenz: MIT.
+
+## 16. Gesammeltes Wissen
+
+Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweisung; Preise und Zahlen vor Gebrauch prüfen.
+
+- `wissen/vibe-coding-sicherheit.md`: Sicherheits-Check für KI-Code. Was KI-geschriebener Code oft vergisst. Vor jedem Veröffentlichen durchgehen.
+- `wissen/app-tempo.md`: Apps mit KI schneller machen. Die wichtigsten Handgriffe, damit sich eine App mit KI schnell anfühlt.
+- `wissen/graphify.md`: Graphify: Wissensgraph aus einem Ordner. Macht aus Code, Notizen und PDFs eine durchsuchbare Karte für Claude Code.
+- `wissen/app-haertetest.md`: Zehn Dinge, die Nutzer mit deiner App tun. Kurzer Test vor dem Teilen, der die häufigsten Ärgernisse findet.
+- `wissen/coding-agenten-werkzeuge.md`: Werkzeuge rund um Coding-Agenten. Oberflächen, Skill-Sammlungen und Helfer, die in den Videos mehrfach vorkamen.
+- `wissen/app-store-start.md`: Was der App Store wirklich verlangt. Kosten, Wartezeiten und Screenshot-Aufbau, bevor du eine iPhone-App planst.
+- `wissen/app-baukasten-stack.md`: Welche Dienste eine App mit Abos braucht. Zahlung, Login, Datenbank, Mails, Analyse, Fehler: der Stapel für ein eigenes Produkt.
+- `wissen/projekt-dokumente.md`: Fünf Dokumente, bevor die KI losbaut. Anforderungen, Technik, Plan, Tests, Veröffentlichung.
+- `wissen/roblox-mit-ki.md`: Roblox-Spiel mit KI bauen. Ablauf von der Idee bis zum Test, Studio verbinden und fertige Aufträge zum Kopieren.
+

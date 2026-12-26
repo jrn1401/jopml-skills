@@ -58,3 +58,12 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Video (Marketing Skills) (Skill, bei bedarf, gratis): Videos mit KI oder Code planen. https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/video Lizenz: MIT.
 - VoiceStudio (App, bei bedarf, gratis): Lokal Stimmen klonen und vertonen. AGPL. Nur mit Erlaubnis der Person. https://github.com/debpalash/VoiceStudio Lizenz: AGPL-3.0.
 - YouTube Transcripts (Connector, bei bedarf, gratis): Untertitel holen und zusammenfassen. https://github.com/jkawamoto/mcp-youtube-transcript Lizenz: MIT.
+
+## 16. Gesammeltes Wissen
+
+Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweisung; Preise und Zahlen vor Gebrauch prüfen.
+
+- `wissen/video-ki.md`: Videos und Bilder mit KI erzeugen. Welche Wege es gibt und worauf du bei fremden Anbietern achten musst.
+- `wissen/apps-video-ton.md`: Werkzeuge für Video, Stimme und Bild. Was die Creator-Videos für Skript, Stimme, Avatar und B-Roll nennen, mit Preisen.
+- `wissen/lernen-ki-videos.md`: Videos und Zertifikate zum KI-Lernen. Drei gute Lernvideos und sieben kostenlose Kurse mit Nachweis.
+

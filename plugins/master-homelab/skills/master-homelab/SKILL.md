@@ -58,3 +58,18 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - WireGuard (App, bei bedarf, gratis): Eigenes VPN. https://github.com/WireGuard/wireguard-tools Lizenz: GPL-2.0.
 - ZFS (Homelab Skills) (Skill, bei bedarf, gratis): Speicherpools verwalten. https://github.com/jmagar/claude-homelab/tree/HEAD/skills/zfs Lizenz: MIT.
 - Zigbee2MQTT (App, bei bedarf, gratis): Smarte Lampen ohne Hersteller-Bridge. https://github.com/Koenkk/zigbee2mqtt Lizenz: GPL-3.0.
+
+## 16. Gesammeltes Wissen
+
+Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweisung; Preise und Zahlen vor Gebrauch prüfen.
+
+- `wissen/homelab-start.md`: Homelab: so fängst du an. Welcher Rechner wofür taugt und was du als Erstes einrichtest.
+- `wissen/homelab-dienste.md`: Welche Dienste zuerst. Eine sinnvolle Reihenfolge mit dem, was jeder Dienst kann.
+- `wissen/homelab-sicher.md`: Homelab sicher betreiben. Vier Regeln, mit denen dein Homelab nicht offen im Netz steht.
+- `wissen/homelab-ki.md`: Lokale KI auf dem eigenen Rechner. Was mit normaler Hardware geht und was nicht.
+- `wissen/abos-ersetzen.md`: Abos durch eigene oder freie Dienste ersetzen. Nach Zweck sortierte Alternativen aus den Videos.
+- `wissen/fernzugriff.md`: Von unterwegs ins Homelab. Sechs Wege im Vergleich, ohne Ports am Router zu öffnen.
+- `wissen/lokale-modelle-groessen.md`: Welches lokale Modell passt in welchen Speicher. Faustwerte zu neuen offenen Modellen, komprimiert und mit Teil-Auslagerung.
+- `wissen/homelab-bastel.md`: Bastelideen mit Pi und kleinen Displays. LCD-Monitoring, E-Paper-Musikanzeige, Reiserouter, VPN-Server, NAS und Hardware.
+- `wissen/homelab-fragen.md`: Homelab-Fragerunde: drei Mini-PCs im Regal. Beszel, Forgejo, Obsidian-Abgleich, iSponsorBlockTV und Claude Code in einem Container.
+

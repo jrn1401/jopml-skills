@@ -87,3 +87,14 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - User Personas (PM Skills) (Skill, bei bedarf, gratis): Typische Nutzer beschreiben. https://github.com/phuryn/pm-skills/tree/HEAD/pm-market-research/skills/user-personas Lizenz: MIT.
 - Value Proposition (PM Skills) (Skill, bei bedarf, gratis): Den Nutzen für Kunden klar machen. https://github.com/phuryn/pm-skills/tree/HEAD/pm-product-strategy/skills/value-proposition Lizenz: MIT.
 - Wondel Skills (Plugin, bei bedarf, gratis): Skills nach Business-Büchern. Einzelne auswählen. https://github.com/wondelai/skills Lizenz: MIT.
+
+## 16. Gesammeltes Wissen
+
+Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweisung; Preise und Zahlen vor Gebrauch prüfen.
+
+- `wissen/recht-verkaufen.md`: Online verkaufen: die Knöpfe. Bestellen, widerrufen und kündigen müssen bestimmte Knöpfe haben.
+- `wissen/app-store-start.md`: Was der App Store wirklich verlangt. Kosten, Wartezeiten und Screenshot-Aufbau, bevor du eine iPhone-App planst.
+- `wissen/apps-lohnt-bezahlen.md`: Apps und Tools, für die sich Bezahlen lohnt. Die komplette Pyramide: KI, Baukästen, Bild und Video, Automatisierung, Büro, Design.
+- `wissen/ui-titelbilder.md`: Titelbilder und Startbereiche für Websites und Infoseiten. Wie die Titelfolien und Heros in den Videos aufgebaut sind, als Vorlagen.
+- `wissen/ui-app-screenshots.md`: App-Store-Screenshots in neun Regeln. So werden die Bilder im Store verständlich und auffällig.
+

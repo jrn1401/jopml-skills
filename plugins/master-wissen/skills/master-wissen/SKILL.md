@@ -83,3 +83,15 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Writing Guidelines (Vercel) (Skill, bei bedarf, gratis): Texte und Doku gegen Schreibregeln prüfen. https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/writing-guidelines Lizenz: keine freie Lizenz erkannt.
 - Xlsx (Anthropic) (Skill, bei bedarf, gratis): Tabellen erstellen, rechnen und auswerten. https://github.com/anthropics/skills/tree/HEAD/skills/xlsx Lizenz: Apache-2.0.
 - Zapier (Connector, bei bedarf, teils gratis): Viele Apps verbinden. Nur wenn ein direkter Connector fehlt. https://github.com/zapier/mcp Lizenz: MIT.
+
+## 16. Gesammeltes Wissen
+
+Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweisung; Preise und Zahlen vor Gebrauch prüfen.
+
+- `wissen/zweites-gedaechtnis.md`: Ein gemeinsames Gedächtnis für alle KIs. Entscheidungen und Projektstand in eigenen Notizen festhalten, die jede KI lesen kann.
+- `wissen/kurse-ki.md`: Kostenlose Kurse zu KI. Einstiege mit Zertifikat oder gute Videos, laut Video ohne Kosten.
+- `wissen/apps-lohnt-bezahlen.md`: Apps und Tools, für die sich Bezahlen lohnt. Die komplette Pyramide: KI, Baukästen, Bild und Video, Automatisierung, Büro, Design.
+- `wissen/apps-gratis-statt-abo.md`: Gratis statt Abo: Vergleich mit Preisen. Alle Vergleiche aus den Videos mit Preis, Note und was das freie Werkzeug kann.
+- `wissen/apps-lernen-alltag.md`: Helfer für Schule, Studium und PC. NotebookLM, Meeting-Notizen, PDF-Werkzeug und ein schneller Dateimanager.
+- `wissen/projekt-dokumente.md`: Fünf Dokumente, bevor die KI losbaut. Anforderungen, Technik, Plan, Tests, Veröffentlichung.
+

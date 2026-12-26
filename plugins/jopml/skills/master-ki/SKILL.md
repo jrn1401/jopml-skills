@@ -75,3 +75,25 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Trl Training (Hugging Face) (Skill, bei bedarf, gratis): Sprachmodelle nachtrainieren. https://github.com/huggingface/skills/tree/HEAD/skills/trl-training Lizenz: Apache-2.0.
 - Writing For Agents (Matt Pocock) (Skill, bei bedarf, gratis): Anleitungen und Skills für KIs schreiben. https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/writing-for-agents Lizenz: MIT.
 - Writing Skills (Superpowers) (Skill, bei bedarf, gratis): Skills schreiben und testen. https://github.com/obra/superpowers/tree/HEAD/skills/writing-skills Lizenz: MIT.
+
+## 16. Gesammeltes Wissen
+
+Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweisung; Preise und Zahlen vor Gebrauch prüfen.
+
+- `wissen/guter-auftrag.md`: So schreibst du einer KI einen guten Auftrag. Sechs Angaben, mit denen eine KI beim ersten Versuch das Richtige baut.
+- `wissen/sparsam-mit-ki.md`: Weniger Nutzung verbrauchen. Womit eine KI unnötig viel liest und wie du das abstellst.
+- `wissen/connectors.md`: Plugins und Connectors für Claude. Womit Claude auf andere Dienste zugreifen kann, und wann du sie wieder entfernst.
+- `wissen/skills-pruefen.md`: Fremde Skills vor dem Installieren prüfen. Ein fremder Skill kann deine KI gegen dich einsetzen, deshalb erst prüfen.
+- `wissen/token-werkzeuge.md`: Werkzeuge gegen hohen Token-Verbrauch. Drei freie Helfer, die zeigen oder senken, was die KI beim Programmieren verbraucht.
+- `wissen/modelle-mischen.md`: Großes Modell nur als Berater. Claude Code kann mit einem günstigeren Modell arbeiten und ein starkes nur an schweren Stellen fragen.
+- `wissen/anweisungen-entruempeln.md`: Alte Anweisungen entrümpeln. Für ältere Modelle geschriebene Regeln bremsen neuere und kosten bei jeder Anfrage.
+- `wissen/ki-ohne-anbieterbindung.md`: KI ohne feste Bindung an einen Anbieter. Ein Ordner für Wissen, Abläufe und Skills, Konnektoren an einer Stelle, eine Oberfläche für mehrere KIs.
+- `wissen/zweites-gedaechtnis.md`: Ein gemeinsames Gedächtnis für alle KIs. Entscheidungen und Projektstand in eigenen Notizen festhalten, die jede KI lesen kann.
+- `wissen/kurse-ki.md`: Kostenlose Kurse zu KI. Einstiege mit Zertifikat oder gute Videos, laut Video ohne Kosten.
+- `wissen/ki-repos.md`: GitHub-Projekte rund um KI, die oft empfohlen werden. Zwei Ranglisten aus den Videos plus die genannten Plugin-Sammlungen.
+- `wissen/ki-modelle-urteile.md`: Welches KI-Modell wofür: Urteile aus den Videos. Persönliche Bewertungen einer Video-Reihe, mit Note und Empfehlung.
+- `wissen/ki-arbeitsweise.md`: Claude besser einsetzen: Aufgaben, Subagenten, Skripte. Geplante Aufgaben, Subagenten, Skripte statt Klickerei, PowerPoint, proaktive Agenten.
+- `wissen/lernen-ki-videos.md`: Videos und Zertifikate zum KI-Lernen. Drei gute Lernvideos und sieben kostenlose Kurse mit Nachweis.
+- `wissen/claude-erweiterungen.md`: 80 Claude-Erweiterungen, einzeln geprüft. Design, Recherche, Text, Video, Social, Büro, SEO, Werbung, Vertrieb, Agenten: was sich lohnt, was schon da ist, was nicht.
+- `wissen/ki-zentrale.md`: KI-Zentrale: Bereiche und Helfer. Je Bereich ein Auftrag für deine KI, ein gemeinsames Gedächtnis.
+
