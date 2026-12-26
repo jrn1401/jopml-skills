@@ -27,11 +27,15 @@ modell-koordinator, aufraeumen-sparen.
 Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Agent Reach (Skill, bei bedarf, gratis): Liest X, Reddit, YouTube und GitHub. Nutzungsbedingungen der Plattformen und Zugangsdaten prüfen. https://github.com/Panniantong/Agent-Reach Lizenz: MIT.
+- Agents MD (Sentry) (Skill, bei bedarf, gratis): Kurze AGENTS.md und CLAUDE.md pflegen. https://github.com/getsentry/skills/tree/HEAD/skills/agents-md Lizenz: Apache-2.0.
+- Agents Sdk (Cloudflare) (Skill, bei bedarf, gratis): KI-Agenten auf Cloudflare bauen. https://github.com/cloudflare/skills/tree/HEAD/skills/agents-sdk Lizenz: Apache-2.0.
 - Caveman (Skill, bei bedarf, gratis): Sehr knappe Antworten, spart Verbrauch. Das Paket bringt auch einen lokalen Proxy mit; der Skill allein reicht. https://github.com/JuliusBrussee/caveman Lizenz: Apache-2.0.
 - ChatGPT (App, bei bedarf, teils gratis):  https://chatgpt.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Claude API (Anthropic) (Skill, bei bedarf, gratis): Nachschlagewerk zur Claude-API. https://github.com/anthropics/skills/tree/HEAD/skills/claude-api Lizenz: Apache-2.0.
 - Claude-Mem (Plugin, bei bedarf, gratis): Gedächtnis über Sitzungen. https://github.com/thedotmack/claude-mem Lizenz: Apache-2.0.
 - CodeBurn (App, lohnt sich, gratis): Zeigt lokal, was wie viel Verbrauch kostet. https://github.com/getagentseal/codeburn Lizenz: MIT.
 - Comet (App, bei bedarf, teils gratis): KI-Browser. https://www.perplexity.ai/comet Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Context Engineering (Addy Osmani) (Skill, bei bedarf, gratis): Der KI den richtigen Kontext geben. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/context-engineering Lizenz: MIT.
 - CrewAI (App, bei bedarf, gratis): Mehrere Agenten arbeiten als Team. https://github.com/crewAIInc/crewAI Lizenz: MIT.
 - DeepSeek (App, bei bedarf, teils gratis): KI-Modelle, auch lokal. https://www.deepseek.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Dify (App, bei bedarf, teils gratis): Baukasten für KI-Apps. Eigene Lizenz. https://github.com/langgenius/dify Lizenz: eigene Lizenz.
@@ -40,17 +44,34 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Gemini (App, bei bedarf, teils gratis): KI-Chat von Google. https://gemini.google.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Genspark (App, bei bedarf, teils gratis): Agenten-Suite. https://www.genspark.ai Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Graphify (Skill, bei bedarf, gratis): Macht aus Code und PDFs eine Wissenskarte, spart Lesen. https://github.com/Graphify-Labs/graphify Lizenz: Apache-2.0.
+- Handoff (Matt Pocock) (Skill, bei bedarf, gratis): Stand für den nächsten Chat zusammenfassen. https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/handoff Lizenz: MIT.
+- Health (Waza) (Skill, bei bedarf, gratis): KI-Einstellungen aufräumen und prüfen. https://github.com/tw93/Waza/tree/HEAD/skills/health Lizenz: MIT.
 - Hermes Agent (App, bei bedarf, gratis): Proaktiver Agent, der selbst Aufgaben übernimmt. Weite Rechte, vorher prüfen. https://github.com/NousResearch/hermes-agent Lizenz: eigene Lizenz.
+- HF Cli (Hugging Face) (Skill, bei bedarf, gratis): Modelle und Daten herunter- und hochladen. https://github.com/huggingface/skills/tree/HEAD/skills/hf-cli Lizenz: Apache-2.0.
+- HF Mem (Hugging Face) (Skill, bei bedarf, gratis): Schätzen, wie viel Grafikspeicher ein Modell braucht. https://github.com/huggingface/skills/tree/HEAD/skills/hf-mem Lizenz: Apache-2.0.
+- Huggingface Gradio (Hugging Face) (Skill, bei bedarf, gratis): Kleine KI-Oberflächen in Python. https://github.com/huggingface/skills/tree/HEAD/skills/huggingface-gradio Lizenz: Apache-2.0.
+- Huggingface Papers (Hugging Face) (Skill, bei bedarf, gratis): Forschungsartikel nachschlagen. https://github.com/huggingface/skills/tree/HEAD/skills/huggingface-papers Lizenz: Apache-2.0.
 - LangChain (App, bei bedarf, gratis): Bibliothek für KI-Apps. https://github.com/langchain-ai/langchain Lizenz: MIT.
 - Langflow (App, bei bedarf, gratis): KI-Abläufe zum Zusammenklicken. https://github.com/langflow-ai/langflow Lizenz: MIT.
 - Last 30 Days (Skill, bei bedarf, gratis): Was in den letzten 30 Tagen zu einem Thema los war. https://github.com/mvanhorn/last30days-skill Lizenz: MIT.
 - LM Studio (App, bei bedarf, gratis): Lokale Modelle mit Oberfläche. https://lmstudio.ai Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Manus (App, bei bedarf, teils gratis): Allzweck-Agent. https://manus.im Lizenz: Anbieter (proprietär oder nicht geprüft).
+- N8n Agents (n8n) (Skill, bei bedarf, gratis): KI-Agenten in n8n bauen. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-agents Lizenz: MIT.
+- N8n Code Javascript (n8n) (Skill, bei bedarf, gratis): JavaScript in n8n-Bausteinen. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-code-javascript Lizenz: MIT.
+- N8n Error Handling (n8n) (Skill, bei bedarf, gratis): Fehler in Abläufen laut und auffindbar machen. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-error-handling Lizenz: MIT.
+- N8n Mcp Tools Expert (n8n) (Skill, bei bedarf, gratis): n8n über MCP steuern. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-mcp-tools-expert Lizenz: MIT.
+- N8n Workflow Patterns (n8n) (Skill, bei bedarf, gratis): Bewährte Muster für Automatisierungen. https://github.com/czlonkowski/n8n-skills/tree/HEAD/skills/n8n-workflow-patterns Lizenz: MIT.
 - Ollama (App, lohnt sich, gratis): Lokale Modelle auf dem eigenen PC. https://github.com/ollama/ollama Lizenz: MIT.
 - Open WebUI (App, bei bedarf, gratis): Chat-Oberfläche für lokale Modelle. Eigene Lizenz. https://github.com/open-webui/open-webui Lizenz: eigene Lizenz.
 - OpenClaw (App, bei bedarf, gratis): Persönlicher Assistent auf dem eigenen Gerät. Hat weite Rechte, nur auf einem getrennten Rechner ausprobieren. https://github.com/openclaw/openclaw Lizenz: MIT.
 - Prompt Master (Skill, bei bedarf, gratis): Schreibt passgenaue Prompts für andere KI-Werkzeuge. https://github.com/nidhinjs/prompt-master Lizenz: MIT.
+- Prompt Optimizer (Sentry) (Skill, bei bedarf, gratis): Prompts schrittweise verbessern. https://github.com/getsentry/skills/tree/HEAD/skills/prompt-optimizer Lizenz: Apache-2.0.
 - RAGFlow (App, bei bedarf, gratis): Fragen an eigene Dokumente. https://github.com/infiniflow/ragflow Lizenz: Apache-2.0.
 - SearXNG (App, lohnt sich, gratis): Private Suche, auch für lokale KI. https://github.com/searxng/searxng Lizenz: AGPL-3.0.
 - Skill Creator (Anthropic) (Skill, lohnt sich, gratis): Eigene Skills bauen, testen und nachschärfen. https://github.com/anthropics/skills/tree/main/skills/skill-creator Lizenz: Apache-2.0.
 - Skill Seekers (Skill, bei bedarf, gratis): Macht aus Doku-Seiten, Repos und PDFs einen Skill. https://github.com/yusufkaraaslan/Skill_Seekers Lizenz: MIT.
+- Source Driven Development (Addy Osmani) (Skill, bei bedarf, gratis): Jede Technik-Entscheidung an der offiziellen Doku belegen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/source-driven-development Lizenz: MIT.
+- Transformers Js (Hugging Face) (Skill, bei bedarf, gratis): Modelle direkt im Browser ausführen. https://github.com/huggingface/skills/tree/HEAD/skills/transformers-js Lizenz: Apache-2.0.
+- Trl Training (Hugging Face) (Skill, bei bedarf, gratis): Sprachmodelle nachtrainieren. https://github.com/huggingface/skills/tree/HEAD/skills/trl-training Lizenz: Apache-2.0.
+- Writing For Agents (Matt Pocock) (Skill, bei bedarf, gratis): Anleitungen und Skills für KIs schreiben. https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/writing-for-agents Lizenz: MIT.
+- Writing Skills (Superpowers) (Skill, bei bedarf, gratis): Skills schreiben und testen. https://github.com/obra/superpowers/tree/HEAD/skills/writing-skills Lizenz: MIT.

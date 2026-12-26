@@ -32,41 +32,87 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Agent Browser (Skill, bei bedarf, gratis): Browser per Kommandozeile für KI-Agenten. https://github.com/vercel-labs/agent-browser Lizenz: Apache-2.0.
 - Agent Skills von Addy Osmani (Skill, lohnt sich, gratis): Planen, Aufgaben schneiden, Schnittstellen, Oberflächen und Absichern als einzelne Arbeitsregeln. https://github.com/addyosmani/agent-skills Lizenz: MIT.
+- API And Interface Design (Addy Osmani) (Skill, bei bedarf, gratis): Stabile Schnittstellen entwerfen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/api-and-interface-design Lizenz: MIT.
 - Archify (Skill, bei bedarf, gratis): Aus Idee oder Code ein interaktives Diagramm oder eine Seite zur Erklärung. https://github.com/tt-a1i/archify Lizenz: Apache-2.0.
 - Awesome Claude Code (App, bei bedarf, gratis): Kuratierte Linkliste zum Stöbern. https://github.com/hesreallyhim/awesome-claude-code Lizenz: eigene Lizenz.
+- Brainstorming (Superpowers) (Skill, bei bedarf, gratis): Vor dem Bauen Ziel und Varianten klären. https://github.com/obra/superpowers/tree/HEAD/skills/brainstorming Lizenz: MIT.
+- Browser Testing With Devtools (Addy Osmani) (Skill, bei bedarf, gratis): Im echten Browser mit den DevTools testen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/browser-testing-with-devtools Lizenz: MIT.
+- Ci Cd And Automation (Addy Osmani) (Skill, bei bedarf, gratis): Automatische Prüfungen und Auslieferung einrichten. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/ci-cd-and-automation Lizenz: MIT.
 - Claude Code (App, lohnt sich, bezahlt): Programmier-Agent im Terminal, Web und am Handy. https://github.com/anthropics/claude-code Lizenz: keine Lizenz erkannt.
 - Claude Code Templates (App, bei bedarf, gratis): Vorlagen für Befehle, Agenten und Einstellungen. Einzelne Vorlagen vor dem Kopieren lesen. https://github.com/davila7/claude-code-templates Lizenz: MIT.
 - Clerk (App, bei bedarf, teils gratis): Fertiger Login. Nur ohne Supabase Auth nötig. https://clerk.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Cloudflare DNS (App, bei bedarf, teils gratis): Domain verwalten und schützen. https://www.cloudflare.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Cloudflare Email Service (Cloudflare) (Skill, bei bedarf, gratis): Mails senden und empfangen. https://github.com/cloudflare/skills/tree/HEAD/skills/cloudflare-email-service Lizenz: Apache-2.0.
 - Cloudflare Skills (Skill, bei bedarf, gratis): Bauen und Veröffentlichen auf Cloudflare. https://github.com/cloudflare/skills Lizenz: Apache-2.0.
+- Code Review And Quality (Addy Osmani) (Skill, bei bedarf, gratis): Änderungen vor dem Mergen in mehreren Blickrichtungen prüfen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/code-review-and-quality Lizenz: MIT.
+- Code Simplification (Addy Osmani) (Skill, bei bedarf, gratis): Code klarer machen, ohne das Verhalten zu ändern. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/code-simplification Lizenz: MIT.
 - Codex (App, bei bedarf, bezahlt): Programmier-Agent von OpenAI. https://openai.com/codex Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Commit (Sentry) (Skill, bei bedarf, gratis): Gute Commit-Nachrichten. https://github.com/getsentry/skills/tree/HEAD/skills/commit Lizenz: Apache-2.0.
+- Composition Patterns (Vercel) (Skill, bei bedarf, gratis): React-Bauteile sauber zusammensetzen. https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/composition-patterns Lizenz: keine freie Lizenz erkannt.
 - Context7 (Connector, lohnt sich, teils gratis): Aktuelle Doku zu Bibliotheken, weniger falsche Aufrufe. Anfragen gehen an den Server von Context7. Kostenlos 1.000 Abfragen im Monat, mit Konto und Schlüssel (Stand 24.12.). https://github.com/upstash/context7 Lizenz: MIT.
 - Cursor (App, bei bedarf, teils gratis): Code-Editor mit KI. https://cursor.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Debugging And Error Recovery (Addy Osmani) (Skill, bei bedarf, gratis): Fehler systematisch bis zur Ursache verfolgen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/debugging-and-error-recovery Lizenz: MIT.
+- Deploy To Vercel (Vercel) (Skill, bei bedarf, gratis): Web-App zu Vercel ausliefern. https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/deploy-to-vercel Lizenz: keine freie Lizenz erkannt.
+- Deprecation And Migration (Addy Osmani) (Skill, bei bedarf, gratis): Altes geordnet ablösen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/deprecation-and-migration Lizenz: MIT.
+- Diagnosing Bugs (Matt Pocock) (Skill, bei bedarf, gratis): Schwere Fehler und Tempoprobleme in Schritten eingrenzen. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/diagnosing-bugs Lizenz: MIT.
+- Executing Plans (Superpowers) (Skill, bei bedarf, gratis): Plan abarbeiten mit Prüfpunkten. https://github.com/obra/superpowers/tree/HEAD/skills/executing-plans Lizenz: MIT.
 - Expo Skills (Skill, bei bedarf, gratis): Handy-Apps mit Expo bauen und veröffentlichen. https://github.com/expo/skills Lizenz: MIT.
+- Find Bugs (Sentry) (Skill, bei bedarf, gratis): Fehler in den eigenen Änderungen suchen. https://github.com/getsentry/skills/tree/HEAD/skills/find-bugs Lizenz: Apache-2.0.
 - Game Dev Agent Skills (Skill, bei bedarf, gratis): Sammlung für Spiele mit Godot, Unity, Roblox und anderen. Sammlung: nur den passenden Skill nehmen. https://github.com/gamedev-skills/awesome-gamedev-agent-skills Lizenz: Apache-2.0.
 - Gemini CLI (App, bei bedarf, teils gratis): Googles Agent im Terminal, mit Erweiterungen. https://github.com/google-gemini/gemini-cli Lizenz: Apache-2.0.
+- Git Workflow And Versioning (Addy Osmani) (Skill, bei bedarf, gratis): Saubere Commits, Zweige und Versionen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/git-workflow-and-versioning Lizenz: MIT.
 - GitHub (Connector, lohnt sich, teils gratis): Code, Pull Requests und CI. Für die KI braucht es einen Zugangsschlüssel (Token), nie in einen Chat eingeben. https://github.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Grill Me (Matt Pocock) (Skill, bei bedarf, gratis): Fragt einen Plan hart aus, bis er trägt. https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grill-me Lizenz: MIT.
+- Hunt (Waza) (Skill, bei bedarf, gratis): Ursache finden, bevor etwas repariert wird. https://github.com/tw93/Waza/tree/HEAD/skills/hunt Lizenz: MIT.
+- Improve Codebase Architecture (Matt Pocock) (Skill, bei bedarf, gratis): Schwachstellen im Aufbau finden und verbessern. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/improve-codebase-architecture Lizenz: MIT.
+- Incremental Implementation (Addy Osmani) (Skill, bei bedarf, gratis): In kleinen, prüfbaren Scheiben liefern. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/incremental-implementation Lizenz: MIT.
+- Interview Me (Addy Osmani) (Skill, bei bedarf, gratis): Fragt nach, bis klar ist, was wirklich gewollt ist. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/interview-me Lizenz: MIT.
 - Karpathy Guidelines (Skill, bei bedarf, gratis): Eine kurze Regeldatei gegen typische Programmierfehler von KIs. Nur verlinkt. https://github.com/multica-ai/andrej-karpathy-skills Lizenz: keine Lizenzdatei erkannt.
 - MCP Builder (Anthropic) (Skill, bei bedarf, gratis): Eigene MCP-Server sauber bauen. https://github.com/anthropics/skills/tree/main/skills/mcp-builder Lizenz: Apache-2.0.
+- Modern Python (Trail of Bits) (Skill, bei bedarf, gratis): Heutige Werkzeuge für Python-Projekte. https://github.com/trailofbits/skills/tree/HEAD/plugins/modern-python/skills/modern-python Lizenz: CC BY-SA 4.0.
+- Mutation Testing (Trail of Bits) (Skill, bei bedarf, gratis): Prüfen, ob die Tests wirklich etwas merken. https://github.com/trailofbits/skills/tree/HEAD/plugins/mutation-testing/skills/mutation-testing Lizenz: CC BY-SA 4.0.
 - Namecheap (App, bei bedarf, bezahlt): Eigene Domain kaufen. https://www.namecheap.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Neon (App, bei bedarf, teils gratis): Postgres mit Branches. https://neon.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Observability And Instrumentation (Addy Osmani) (Skill, bei bedarf, gratis): Protokolle und Messwerte einbauen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/observability-and-instrumentation Lizenz: MIT.
 - Official Plugins (App, lohnt sich, gratis): Anthropics Plugin-Verzeichnis, hier zuerst suchen. https://github.com/anthropics/claude-plugins-official Lizenz: Apache-2.0.
 - OpenCode (App, bei bedarf, gratis): Offener Coding-Agent für viele Modelle. https://github.com/anomalyco/opencode Lizenz: MIT.
+- Optimize (Vercel) (Skill, bei bedarf, gratis): Kosten und Tempo eines Vercel-Projekts prüfen. https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/vercel-optimize Lizenz: keine freie Lizenz erkannt.
 - PayPal (Connector, bei bedarf, teils gratis): PayPal-Zahlungen. https://github.com/paypal/agent-toolkit Lizenz: Apache-2.0.
+- Performance Optimization (Addy Osmani) (Skill, bei bedarf, gratis): Tempo messen und gezielt verbessern. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/performance-optimization Lizenz: MIT.
 - Pinecone (App, bei bedarf, teils gratis): Suche über eigene Texte (Vektoren). https://www.pinecone.io Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Planning And Task Breakdown (Addy Osmani) (Skill, bei bedarf, gratis): Arbeit in kleine, geordnete Aufgaben teilen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/planning-and-task-breakdown Lizenz: MIT.
 - Planning with Files (Skill, bei bedarf, gratis): Plan und Fortschritt als Dateien, damit die Arbeit nach Abbruch weitergeht. Bringt Hooks mit, vor dem Installieren ansehen. https://github.com/OthmanAdi/planning-with-files Lizenz: MIT.
 - Playwright MCP (Connector, bei bedarf, gratis): Die KI bedient einen Browser und testet Webseiten. https://github.com/microsoft/playwright-mcp Lizenz: Apache-2.0.
 - Ponytail (Plugin, lohnt sich, gratis): Wählt den einfachsten Weg und schreibt weniger Code. Schreibt lokal eine Aufgabenliste. Ein Webhook ist möglich, aber ab Werk aus. https://github.com/DietrichGebert/ponytail Lizenz: MIT.
+- Property Based Testing (Trail of Bits) (Skill, bei bedarf, gratis): Tests, die viele Eingaben selbst erzeugen. https://github.com/trailofbits/skills/tree/HEAD/plugins/property-based-testing/skills/property-based-testing Lizenz: CC BY-SA 4.0.
+- Prototype (Matt Pocock) (Skill, bei bedarf, gratis): Wegwerf-Prototyp, um eine Frage zu klären. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/prototype Lizenz: MIT.
 - React Best Practices (Vercel) (Skill, bei bedarf, gratis): Regeln für schnelle React- und Next.js-Apps. Nur verlinkt. https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices Lizenz: keine Lizenzdatei erkannt.
+- React Native Skills (Vercel) (Skill, bei bedarf, gratis): Schnelle Handy-Apps mit React Native. https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/react-native-skills Lizenz: keine freie Lizenz erkannt.
+- Receiving Code Review (Superpowers) (Skill, bei bedarf, gratis): Rückmeldungen prüfen statt blind umsetzen. https://github.com/obra/superpowers/tree/HEAD/skills/receiving-code-review Lizenz: MIT.
 - Roblox Studio MCP (Connector, bei bedarf, gratis): Deine KI liest, baut und testet in Roblox Studio. Steckt in Roblox Studio. Kann jedes öffenbare Spiel ändern. https://create.roblox.com/docs/studio/mcp Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Shipping And Launch (Addy Osmani) (Skill, bei bedarf, gratis): Checkliste vor dem Veröffentlichen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/shipping-and-launch Lizenz: MIT.
 - Skills von Matt Pocock (Skill, lohnt sich, gratis): Ausfragen bis der Plan steht (grill-me), Test zuerst, Fehlersuche, Übergabe an den nächsten Chat. https://github.com/mattpocock/skills Lizenz: MIT.
+- Spec Driven Development (Addy Osmani) (Skill, bei bedarf, gratis): Erst die Vorgabe schreiben, dann bauen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/spec-driven-development Lizenz: MIT.
+- SQL Queries (PM Skills) (Skill, bei bedarf, gratis): Aus Fragen SQL machen. https://github.com/phuryn/pm-skills/tree/HEAD/pm-data-analytics/skills/sql-queries Lizenz: MIT.
 - Stripe (Connector, bei bedarf, teils gratis): Zahlungen, Abos und Rechnungen. Erst im Testmodus. Unter 18 nur mit Eltern. https://github.com/stripe/ai Lizenz: MIT.
 - Supabase (Connector, lohnt sich, teils gratis): Datenbank, Login und Server-Funktionen. https://supabase.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Supabase (Supabase) (Skill, bei bedarf, gratis): Alles rund um Supabase richtig machen. https://github.com/supabase/agent-skills/tree/HEAD/skills/supabase Lizenz: MIT.
 - Supabase Agent Skills (Skill, bei bedarf, gratis): Offizielle Regeln für Datenbank und Rechte mit Supabase. https://github.com/supabase/agent-skills Lizenz: MIT.
+- Supabase Postgres Best Practices (Supabase) (Skill, bei bedarf, gratis): Schnelle und sichere Postgres-Abfragen. https://github.com/supabase/agent-skills/tree/HEAD/skills/supabase-postgres-best-practices Lizenz: MIT.
 - Superpowers (Plugin, lohnt sich, gratis): Fester Ablauf: erst klären und planen, dann bauen und testen. Gut für große Aufgaben, kostet mehr Verbrauch. https://github.com/obra/superpowers Lizenz: MIT.
+- Systematic Debugging (Superpowers) (Skill, bei bedarf, gratis): Erst Ursache finden, dann reparieren. https://github.com/obra/superpowers/tree/HEAD/skills/systematic-debugging Lizenz: MIT.
 - T3 Code (App, bei bedarf, gratis): Eine Oberfläche für mehrere Coding-Agenten, auch vom Handy. https://github.com/pingdotgg/t3code Lizenz: MIT.
 - Task Master (Plugin, bei bedarf, gratis): Zerlegt Projekte in Aufgaben und verwaltet sie. Eigene Lizenz. https://github.com/eyaltoledano/claude-task-master Lizenz: eigene Lizenz.
+- TDD (Matt Pocock) (Skill, bei bedarf, gratis): Erst den Test, dann den Code. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/tdd Lizenz: MIT.
 - Termphin (App, bei bedarf, teils gratis): SSH am Handy, Sitzungen bleiben, Meldung wenn der Agent wartet. Nur die Product-Hunt-Seite gefunden. https://www.producthunt.com/products/termphin Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Think (Waza) (Skill, bei bedarf, gratis): Rohe Idee in einen geprüften Plan verwandeln. https://github.com/tw93/Waza/tree/HEAD/skills/think Lizenz: MIT.
+- To Spec (Matt Pocock) (Skill, bei bedarf, gratis): Aus dem Gespräch eine Vorgabe machen. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/to-spec Lizenz: MIT.
+- To Tickets (Matt Pocock) (Skill, bei bedarf, gratis): Vorgabe in einzelne Aufgaben zerlegen. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/to-tickets Lizenz: MIT.
 - Upstash (App, bei bedarf, teils gratis): Zwischenspeicher und Rate-Limits. https://upstash.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Vercel (App, bei bedarf, teils gratis): Hosting mit Auto-Deploy. https://vercel.com Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Verification Before Completion (Superpowers) (Skill, bei bedarf, gratis): Erst nachweisen, dann „fertig“ sagen. https://github.com/obra/superpowers/tree/HEAD/skills/verification-before-completion Lizenz: MIT.
+- Wayfinder (Matt Pocock) (Skill, bei bedarf, gratis): Große Vorhaben planen, die mehrere Sitzungen brauchen. https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/wayfinder Lizenz: MIT.
 - Webapp Testing (Anthropic) (Skill, lohnt sich, gratis): Die KI testet eine Web-App im echten Browser. https://github.com/anthropics/skills/tree/main/skills/webapp-testing Lizenz: Apache-2.0.
+- Workers Best Practices (Cloudflare) (Skill, bei bedarf, gratis): Server-Funktionen sauber betreiben. https://github.com/cloudflare/skills/tree/HEAD/skills/workers-best-practices Lizenz: Apache-2.0.
+- Wrangler (Cloudflare) (Skill, bei bedarf, gratis): Cloudflare-Kommandozeile. https://github.com/cloudflare/skills/tree/HEAD/skills/wrangler Lizenz: Apache-2.0.
+- Writing Plans (Superpowers) (Skill, bei bedarf, gratis): Ausführbaren Plan schreiben. https://github.com/obra/superpowers/tree/HEAD/skills/writing-plans Lizenz: MIT.
