@@ -24,3 +24,6 @@ Im Video: T3 Code. Aufgaben an Modelle verschiedener Anbieter (Gemini, Muse, Cod
 
 Beispiel aus dem Video: Claude schreibt ein Angebot, Codex prüft ein altes und korrigiert Preis und Lieferzeit anhand des Ordners.
 
+## Wo die Bindung entsteht
+In der Oberfläche eines Anbieters liegen nach einiger Zeit: Chats, Projekte, Gedächtnis, Skills und Konnektoren. Alles, was im eigenen Ordner steht, zieht beim Wechsel mit, der Rest nicht.
+

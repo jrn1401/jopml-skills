@@ -94,4 +94,5 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/apps-gratis-statt-abo.md`: Gratis statt Abo: Vergleich mit Preisen. Alle Vergleiche aus den Videos mit Preis, Note und was das freie Werkzeug kann.
 - `wissen/apps-lernen-alltag.md`: Helfer für Schule, Studium und PC. NotebookLM, Meeting-Notizen, PDF-Werkzeug und ein schneller Dateimanager.
 - `wissen/projekt-dokumente.md`: Fünf Dokumente, bevor die KI losbaut. Anforderungen, Technik, Plan, Tests, Veröffentlichung.
+- `wissen/agent-mit-skills.md`: Ein Agent mit Skills statt vieler Abteilungs-Agenten. Ein gemeinsamer Kontext, je Aufgabe ein Skill, statt vieler Experten-Agenten.
 

@@ -19,3 +19,15 @@ Regeln lernen:
 Nachholen:
 > Geh den ganzen Chat durch und mach aus allem Behaltenswerten Notizen: eine je Thema, ein Ordner je Projekt, eine Übersicht je Projekt, eine „Start“-Notiz. Keine Notiz bleibt ohne Verbindung. Liste am Ende auf, was du angelegt hast.
 
+## Obsidian kurz erklärt
+
+Ordnervorschlag: `01 Projekte`, `02 Kunden`, `03 Wissen`, `04 Vorlagen`, `05 Archiv`. Vorlagen (zum Beispiel `04 Vorlagen/Angebot.md`) liest die KI direkt.
+
+**Eine Wahrheit je Sache:** eine einzige Datei für Öffnungszeiten oder Preise, Altes ersetzen statt danebenlegen.
+
+## Aufräumen, zum Beispiel zum Jahreswechsel
+1. Veraltete Notizen und erledigte Dinge entfernen, auch die festen Anweisungen in ChatGPT oder Claude (Einstellungen) aktualisieren.
+2. Die KI suchen lassen, ohne dass sie etwas ändert:
+> Such nach Notizen, die veraltet sind, sich widersprechen oder doppelt sind, und zeig mir eine Liste, bevor du etwas änderst.
+3. Ziele für das neue Jahr in die Anweisungen oder ins Gedächtnis schreiben, damit die KI darauf hinarbeitet.
+

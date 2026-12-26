@@ -45,6 +45,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Frontend Slides (Skill, bei bedarf, gratis): Präsentationen als HTML-Seiten gestalten. https://github.com/zarazhangrui/frontend-slides Lizenz: MIT.
 - Frontend UI Engineering (Addy Osmani) (Skill, bei bedarf, gratis): Zugängliche, anpassungsfähige Oberflächen bauen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/frontend-ui-engineering Lizenz: MIT.
 - Gamma (Connector, lohnt sich, teils gratis): Aus Text eine Präsentation oder Seite machen. Als Connector in claude.ai, Konto und Guthaben nötig. https://gamma.app Lizenz: Anbieter (proprietär oder nicht geprüft).
+- getdesign.md (App, bei bedarf, teils gratis): DESIGN.md-Vorlagen bekannter Stile für den Agenten. Preis und Umfang nicht geprüft. https://getdesign.md Lizenz: Anbieter (proprietär oder nicht geprüft).
 - GSAP Core (GSAP) (Skill, bei bedarf, gratis): Grundlagen der Animationen. https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-core Lizenz: MIT.
 - GSAP Performance (GSAP) (Skill, bei bedarf, gratis): Ruckelfreie Animationen. https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-performance Lizenz: MIT.
 - GSAP Plugins (GSAP) (Skill, bei bedarf, gratis): Zusatz-Effekte wie Ziehen und Umsortieren. https://github.com/greensock/gsap-skills/tree/HEAD/skills/gsap-plugins Lizenz: MIT.
@@ -59,11 +60,13 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Lovable (App, bei bedarf, teils gratis): App-Baukasten: aus Text wird eine Web-App. https://lovable.dev Lizenz: Anbieter (proprietär oder nicht geprüft).
 - LukeW MCP (Connector, bei bedarf, gratis): Gestaltungsrat aus den Texten von Luke Wroblewski. Adresse nur aus dem Video, Betreiber nicht geprüft. https://lukew.com/MCP Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Microinteractions (Wondelai) (Skill, bei bedarf, gratis): Kleine Rückmeldungen gestalten. https://github.com/wondelai/skills/tree/HEAD/microinteractions Lizenz: MIT.
+- Mobbin (Connector, bei bedarf, bezahlt): Bildschirme echter Apps und Seiten als Vorbilder, auch als MCP. MCP nur mit Pro, Team oder Enterprise (Stand 26.12.). https://mobbin.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Neuform (App, bei bedarf, teils gratis): Sammlung von Stilen als DESIGN.md. Adresse war im Video nicht lesbar. Kein offizieller Link gefunden. Lizenz: unbekannt.
 - Penpot (App, bei bedarf, gratis): Freie Alternative zu Figma. https://github.com/penpot/penpot Lizenz: MPL-2.0.
 - pixelfx (Skill, bei bedarf, gratis): 244 Pixel-Effekte für Browser-Spiele. Nur für Spiele. https://github.com/patch-gg/pixelfx Lizenz: MIT.
 - React View Transitions (Vercel) (Skill, bei bedarf, gratis): Weiche Seitenübergänge in React. https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/react-view-transitions Lizenz: keine freie Lizenz erkannt.
 - Refactoring UI (Wondelai) (Skill, bei bedarf, gratis): Oberflächen nach Refactoring-UI-Regeln verbessern. https://github.com/wondelai/skills/tree/HEAD/refactoring-ui Lizenz: MIT.
+- Refero (Connector, bei bedarf, bezahlt): Sammlung echter Oberflächen als Vorbilder, auch als MCP. MCP nur mit bezahltem Plan (Stand 26.12.). https://refero.design Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Replit (App, bei bedarf, teils gratis): Bauen und veröffentlichen im Browser. https://replit.com Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Schema (Marketing Skills) (Skill, bei bedarf, gratis): Strukturierte Daten (JSON-LD) für Suchmaschinen. https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/schema Lizenz: MIT.
 - Shadcn UI (Stitch) (Skill, bei bedarf, gratis): Fertige Bauteile mit shadcn/ui nutzen. https://github.com/google-labs-code/stitch-skills/tree/HEAD/plugins/stitch-build/skills/shadcn-ui Lizenz: Apache-2.0.
@@ -111,4 +114,5 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/ui-login-code.md`: Login und Code-Eingabe, die nicht nach KI aussehen. Zwei Vorher-Nachher-Beispiele mit konkreten Regeln.
 - `wissen/app-live-gehen.md`: Die erste App live bringen. Fünf Schritte von lokal bis online, die Haken der Gratis-Tarife und was in der Praxis noch dazukommt.
 - `wissen/website-sechs-schritte.md`: Website mit KI: sechs Schritte. Material, Besucher, Design, Recht, Online, Google.
+- `wissen/design-workflow-ki.md`: Webseiten mit KI gestalten wie ein Designer. Vorbilder, Skills, Entwürfe, DESIGN.md, bauen und per Bildschirmfoto prüfen.
 
