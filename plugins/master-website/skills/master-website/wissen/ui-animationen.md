@@ -22,3 +22,9 @@ Test mit geschlossenen Augen: Erkennt man am Klang, was passiert ist?
 - Lautstärke-Einstellung beachten.
 - Erfolgston erst, wenn der Vorgang wirklich geklappt hat.
 
+## Drei Regeln aus dem Skill „apple-design“ (Emil Kowalski)
+- Nicht warten lassen: Wird ein schließendes Menü unterbrochen, kehrt die Bewegung sofort um.
+- Schwung zählt: Schnelles Wischen wirft weiter als langsames Ziehen.
+- Tiefe: Menüs schweben über dem Inhalt, größere Flächen werfen mehr Schatten, dahinter abdunkeln und leicht zurücksetzen.
+
+

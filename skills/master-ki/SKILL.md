@@ -24,7 +24,7 @@ modell-koordinator, aufraeumen-sparen.
 
 ## Alle Quellen und Server
 
-Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-27. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Agent Reach (Skill, bei bedarf, gratis): Liest X, Reddit, YouTube und GitHub. Nutzungsbedingungen der Plattformen und Zugangsdaten prüfen. https://github.com/Panniantong/Agent-Reach Lizenz: MIT.
 - Agents MD (Sentry) (Skill, bei bedarf, gratis): Kurze AGENTS.md und CLAUDE.md pflegen. https://github.com/getsentry/skills/tree/HEAD/skills/agents-md Lizenz: Apache-2.0.

@@ -21,7 +21,7 @@ description: "Sammel-Skill Video, Bild und Ton: wählt je Aufgabe das passende W
 
 ## Alle Quellen und Server
 
-Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-27. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Algorithmic Art (Anthropic) (Skill, bei bedarf, gratis): Generative Grafik mit p5.js. https://github.com/anthropics/skills/tree/HEAD/skills/algorithmic-art Lizenz: Apache-2.0.
 - Blender (App, bei bedarf, gratis): 3D-Modelle, Animationen und Renderings. Lieber ein Python-Skript schreiben lassen als Klick für Klick steuern. Der Claude-Connector braucht Claude Desktop und Blender ab 4.2. https://github.com/blender/blender Lizenz: GPL-3.0.
@@ -66,4 +66,5 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/video-ki.md`: Videos und Bilder mit KI erzeugen. Welche Wege es gibt und worauf du bei fremden Anbietern achten musst.
 - `wissen/apps-video-ton.md`: Werkzeuge für Video, Stimme und Bild. Was die Creator-Videos für Skript, Stimme, Avatar und B-Roll nennen, mit Preisen.
 - `wissen/lernen-ki-videos.md`: Videos und Zertifikate zum KI-Lernen. Drei gute Lernvideos und sieben kostenlose Kurse mit Nachweis.
+- `wissen/app-marketing-videos.md`: Sieben Video-Ideen für App-Downloads. Reichweite ohne Werbebudget.
 

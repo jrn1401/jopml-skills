@@ -10,6 +10,10 @@ description: "Sammel-Skill Marketing und Verkaufen: wählt je Aufgabe das passen
 2. Schon Installiertes geht vor, Bezahltes nur mit Zustimmung.
 3. Vor jeder Installation README und Lizenz lesen, Skripte, Hooks und versteckte Anweisungen ansehen, erst nach Zustimmung ausführen.
 
+## Eigene Skills im Paket
+
+app-vermarkten.
+
 ## Wann welches Werkzeug
 
 - **Texte, SEO, Wachstum:** Marketing Skills, Claude SEO, GEO SEO, Open SEO, Search Console MCP
@@ -20,7 +24,7 @@ description: "Sammel-Skill Marketing und Verkaufen: wählt je Aufgabe das passen
 
 ## Alle Quellen und Server
 
-Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-27. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - AB Testing (Marketing Skills) (Skill, bei bedarf, gratis): Varianten sauber testen. https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/ab-testing Lizenz: MIT.
 - Ad Creative (Marketing Skills) (Skill, bei bedarf, gratis): Anzeigentexte und Motive. https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/ad-creative Lizenz: MIT.
@@ -60,6 +64,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Marketing Ideas (Marketing Skills) (Skill, bei bedarf, gratis): Ideen für Wachstum. https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/marketing-ideas Lizenz: MIT.
 - Marketing Plan (Marketing Skills) (Skill, bei bedarf, gratis): Gesamtplan für den Markteintritt. https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/marketing-plan Lizenz: MIT.
 - Marketing Skills (Plugin, lohnt sich, gratis): Werbetexte, SEO, Analyse und Wachstum. Enthält Werkzeuge für viele Dienste; Schlüssel nur setzen, wenn gebraucht. https://github.com/coreyhaines31/marketingskills Lizenz: MIT.
+- Meta-Werbebibliothek (App, lohnt sich, gratis): Zeigt, welche Anzeigen andere gerade schalten. https://www.facebook.com/ads/library Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Microsoft Clarity (Connector, bei bedarf, gratis): Zeigt Klicks und Hänger. Aufzeichnung nur mit Einwilligung. https://github.com/microsoft/clarity-mcp-server Lizenz: MIT.
 - Mom Test (Wondelai) (Skill, bei bedarf, gratis): Kunden so fragen, dass sie nicht schönreden. https://github.com/wondelai/skills/tree/HEAD/mom-test Lizenz: MIT.
 - Offers (Marketing Skills) (Skill, bei bedarf, gratis): Das Angebot selbst besser machen. https://github.com/coreyhaines31/marketingskills/tree/HEAD/skills/offers Lizenz: MIT.
@@ -83,6 +88,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Stanley (App, bei bedarf, teils gratis): Marketing-Werkzeug aus dem Bild. Original nicht eindeutig. https://stan.store/blog/stanley/ Lizenz: unbekannt.
 - Startup Canvas (PM Skills) (Skill, bei bedarf, gratis): Geschäftsidee auf einer Seite. https://github.com/phuryn/pm-skills/tree/HEAD/pm-product-strategy/skills/startup-canvas Lizenz: MIT.
 - Storybrand Messaging (Wondelai) (Skill, bei bedarf, gratis): Botschaft als Geschichte mit dem Kunden in der Hauptrolle. https://github.com/wondelai/skills/tree/HEAD/plugins/wondelai-skills/skills/storybrand-messaging Lizenz: MIT.
+- Superwall (Connector, bei bedarf, teils gratis): Bezahlseiten in Apps bauen und gegeneinander testen, auch als MCP. Preise nicht geprüft. https://superwall.com/docs/dashboard/guides/superwall-mcp Lizenz: Anbieter (proprietär oder nicht geprüft).
 - SWOT Analysis (PM Skills) (Skill, bei bedarf, gratis): Stärken, Schwächen, Chancen, Risiken. https://github.com/phuryn/pm-skills/tree/HEAD/pm-product-strategy/skills/swot-analysis Lizenz: MIT.
 - User Personas (PM Skills) (Skill, bei bedarf, gratis): Typische Nutzer beschreiben. https://github.com/phuryn/pm-skills/tree/HEAD/pm-market-research/skills/user-personas Lizenz: MIT.
 - Value Proposition (PM Skills) (Skill, bei bedarf, gratis): Den Nutzen für Kunden klar machen. https://github.com/phuryn/pm-skills/tree/HEAD/pm-product-strategy/skills/value-proposition Lizenz: MIT.
@@ -98,4 +104,7 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/ui-titelbilder.md`: Titelbilder und Startbereiche für Websites und Infoseiten. Wie die Titelfolien und Heros in den Videos aufgebaut sind, als Vorlagen.
 - `wissen/ui-app-screenshots.md`: App-Store-Screenshots in neun Regeln. So werden die Bilder im Store verständlich und auffällig.
 - `wissen/website-sechs-schritte.md`: Website mit KI: sechs Schritte. Material, Besucher, Design, Recht, Online, Google.
+- `wissen/app-onboarding.md`: Onboarding und Bindung: damit Nutzer bleiben. Erste Minuten, Fortschrittsbalken, Anmeldeseite und was nach Tag eins zählt.
+- `wissen/app-geld-verdienen.md`: Mit der App Geld verdienen. Idee prüfen, Preise erhöhen, Bezahlseite, und was man nicht nachmacht.
+- `wissen/app-marketing-videos.md`: Sieben Video-Ideen für App-Downloads. Reichweite ohne Werbebudget.
 

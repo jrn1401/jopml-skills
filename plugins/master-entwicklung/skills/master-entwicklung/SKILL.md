@@ -12,7 +12,7 @@ description: "Sammel-Skill Programmieren: wählt je Aufgabe das passende Werkzeu
 
 ## Eigene Skills im Paket
 
-testen-debuggen, supabase-rls, github-deploy.
+app-bauen, testen-debuggen, supabase-rls, github-deploy.
 
 ## Wann welches Werkzeug
 
@@ -28,7 +28,7 @@ testen-debuggen, supabase-rls, github-deploy.
 
 ## Alle Quellen und Server
 
-Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-27. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Agent Browser (Skill, bei bedarf, gratis): Browser per Kommandozeile für KI-Agenten. https://github.com/vercel-labs/agent-browser Lizenz: Apache-2.0.
 - Agent Skills von Addy Osmani (Skill, lohnt sich, gratis): Planen, Aufgaben schneiden, Schnittstellen, Oberflächen und Absichern als einzelne Arbeitsregeln. https://github.com/addyosmani/agent-skills Lizenz: MIT.
@@ -48,6 +48,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Code Review And Quality (Addy Osmani) (Skill, bei bedarf, gratis): Änderungen vor dem Mergen in mehreren Blickrichtungen prüfen. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/code-review-and-quality Lizenz: MIT.
 - Code Simplification (Addy Osmani) (Skill, bei bedarf, gratis): Code klarer machen, ohne das Verhalten zu ändern. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/code-simplification Lizenz: MIT.
 - Codex (App, bei bedarf, bezahlt): Programmier-Agent von OpenAI. https://openai.com/codex Lizenz: Anbieter (proprietär oder nicht geprüft).
+- Codex-Plugin für Claude Code (Plugin, bei bedarf, teils gratis): OpenAIs Codex prüft Code von Claude oder übernimmt Aufgaben. Geprüft 27.12.: Prüfschleife ist standardmäßig aus. Braucht ChatGPT-Konto oder API-Schlüssel, der Code geht an OpenAI. https://github.com/openai/codex-plugin-cc Lizenz: Apache-2.0.
 - Commit (Sentry) (Skill, bei bedarf, gratis): Gute Commit-Nachrichten. https://github.com/getsentry/skills/tree/HEAD/skills/commit Lizenz: Apache-2.0.
 - Composition Patterns (Vercel) (Skill, bei bedarf, gratis): React-Bauteile sauber zusammensetzen. https://github.com/vercel-labs/agent-skills/tree/HEAD/skills/composition-patterns Lizenz: keine freie Lizenz erkannt.
 - Context7 (Connector, lohnt sich, teils gratis): Aktuelle Doku zu Bibliotheken, weniger falsche Aufrufe. Anfragen gehen an den Server von Context7. Kostenlos 1.000 Abfragen im Monat, mit Konto und Schlüssel (Stand 24.12.). https://github.com/upstash/context7 Lizenz: MIT.
@@ -71,6 +72,7 @@ Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 - Interview Me (Addy Osmani) (Skill, bei bedarf, gratis): Fragt nach, bis klar ist, was wirklich gewollt ist. https://github.com/addyosmani/agent-skills/tree/HEAD/skills/interview-me Lizenz: MIT.
 - IONOS Deploy Now (App, bei bedarf, kostenpflichtig): Websites und Apps direkt von GitHub veröffentlichen. Lockpreis im ersten Monat. https://www.ionos.de/hosting/deploy-now Lizenz: Anbieter (proprietär oder nicht geprüft).
 - Karpathy Guidelines (Skill, bei bedarf, gratis): Eine kurze Regeldatei gegen typische Programmierfehler von KIs. Nur verlinkt. https://github.com/multica-ai/andrej-karpathy-skills Lizenz: keine Lizenzdatei erkannt.
+- Locust (App, bei bedarf, gratis): Lasttest: viele Nutzer gleichzeitig nachstellen. Nur gegen eigene Systeme. https://locust.io Lizenz: MIT.
 - MCP Builder (Anthropic) (Skill, bei bedarf, gratis): Eigene MCP-Server sauber bauen. https://github.com/anthropics/skills/tree/main/skills/mcp-builder Lizenz: Apache-2.0.
 - Modern Python (Trail of Bits) (Skill, bei bedarf, gratis): Heutige Werkzeuge für Python-Projekte. https://github.com/trailofbits/skills/tree/HEAD/plugins/modern-python/skills/modern-python Lizenz: CC BY-SA 4.0.
 - Mutation Testing (Trail of Bits) (Skill, bei bedarf, gratis): Prüfen, ob die Tests wirklich etwas merken. https://github.com/trailofbits/skills/tree/HEAD/plugins/mutation-testing/skills/mutation-testing Lizenz: CC BY-SA 4.0.
@@ -137,4 +139,10 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/roblox-mit-ki.md`: Roblox-Spiel mit KI bauen. Ablauf von der Idee bis zum Test, Studio verbinden und fertige Aufträge zum Kopieren.
 - `wissen/app-live-gehen.md`: Die erste App live bringen. Fünf Schritte von lokal bis online, die Haken der Gratis-Tarife und was in der Praxis noch dazukommt.
 - `wissen/agenten-parallel.md`: Mehrere KI-Agenten gleichzeitig. Eine Liste sauber auf mehrere Agenten aufteilen, mit Wegen in Claude Code und passenden Apps.
+- `wissen/app-onboarding.md`: Onboarding und Bindung: damit Nutzer bleiben. Erste Minuten, Fortschrittsbalken, Anmeldeseite und was nach Tag eins zählt.
+- `wissen/app-geld-verdienen.md`: Mit der App Geld verdienen. Idee prüfen, Preise erhöhen, Bezahlseite, und was man nicht nachmacht.
+- `wissen/ui-knoepfe-dialoge.md`: Elf Knöpfe und gute Rückfragen. Knopfverhalten mit Namen, Dialoge ohne „Bist du sicher?“, Gesten.
+- `wissen/app-skalieren.md`: Von 10 auf 1.000 Nutzer. Limit auf dem Server, Zwischenspeicher, Warteschlangen, Indizes, Lasttest.
+- `wissen/ui-mikrobewegungen.md`: Fünf kleine Bewegungen mit Prüfregel. Federnder Knopf, gleitender Reiter, Zähler, Menü zum X, aufklappende Karte, mit geprüftem Code.
+- `wissen/ui-karten-hierarchie.md`: Fünf Feinschliffe: Ecken, Abstände, Zahl, Tiefe, Farbe. Regeln mit Maßen und geprüftem Code für einen Bildschirm mit wichtiger Zahl und Hauptaktion.
 

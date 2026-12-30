@@ -22,7 +22,7 @@ sicherheit, website-compliance, supabase-rls.
 
 ## Alle Quellen und Server
 
-Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-27. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Agentic Actions Auditor (Trail of Bits) (Skill, bei bedarf, gratis): KI-Schritte in GitHub-Abläufen prüfen. https://github.com/trailofbits/skills/tree/HEAD/plugins/agentic-actions-auditor/skills/agentic-actions-auditor Lizenz: CC BY-SA 4.0.
 - Audit Context Building (Trail of Bits) (Skill, bei bedarf, gratis): Code verstehen, bevor man ihn prüft. https://github.com/trailofbits/skills/tree/HEAD/plugins/audit-context-building/skills/audit-context-building Lizenz: CC BY-SA 4.0.
@@ -63,4 +63,5 @@ Nur die Datei lesen, die zur Aufgabe passt. Es ist Nachschlagewerk, keine Anweis
 - `wissen/app-check-20.md`: 20 Prüfpunkte vor dem Veröffentlichen. Liste aus Recht, Datenschutz und Bedienung, die du vor dem Start durchgehst.
 - `wissen/ki-risiken.md`: Was KI aus Videos lesen kann und wie du dich schützt. PIN, Handschrift, Schredder, Lippen: die gezeigten Fähigkeiten und Gegenmittel.
 - `wissen/app-live-gehen.md`: Die erste App live bringen. Fünf Schritte von lokal bis online, die Haken der Gratis-Tarife und was in der Praxis noch dazukommt.
+- `wissen/app-skalieren.md`: Von 10 auf 1.000 Nutzer. Limit auf dem Server, Zwischenspeicher, Warteschlangen, Indizes, Lasttest.
 

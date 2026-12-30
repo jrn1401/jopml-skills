@@ -26,7 +26,7 @@ funde-auswerten.
 
 ## Alle Quellen und Server
 
-Stand 2026-12-25. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
+Stand 2026-12-27. Fremde Werkzeuge, nur verlinkt. Rechte bei den Anbietern.
 
 - Actual Budget (App, bei bedarf, gratis): Haushaltsbuch statt YNAB. https://github.com/actualbudget/actual Lizenz: MIT.
 - Anthropic Skills (Plugin, lohnt sich, gratis): Word, Excel, PowerPoint, PDF. In claude.ai eingebaut. Lizenz je Ordner. https://github.com/anthropics/skills Lizenz: keine Lizenz erkannt.
