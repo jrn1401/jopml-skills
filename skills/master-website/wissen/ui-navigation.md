@@ -11,4 +11,12 @@
 
 Feste Leiste oben (Sticky Nav): bleibt beim Scrollen stehen, mit leichtem Glas-Effekt.
 
+## Gewohnte Muster (Jakob's Law)
+
+Nutzer verbringen fast ihre ganze Zeit in anderen Apps und erwarten dasselbe Verhalten.
+
+- Runterziehen lädt neu, vom linken Rand wischen geht zurück.
+- Höchstens 5 Tabs unten, Home links, Profil ganz rechts, Hauptaktion „Erstellen“ in der Mitte.
+- Einstellungen nicht als Tab: oben rechts oder im Profil.
+- Große Umbauten einer vertrauten Oberfläche schrittweise und abschaltbar.
 
